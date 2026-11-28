@@ -24,17 +24,16 @@
   <link rel="shortcut icon" type="image/png" href="../images/favicon.ico" />
   <script>
     // A phone goes straight to its store, a computer to the downloads on the
-    // home page. An iPhone stays here until the App Store link is in.
+    // home page.
     (function () {
       var googlePlay = 'https://play.google.com/store/apps/details?id=xyz.p2plabs.peersky'
-      // TODO: the App Store link, once Apple approves PeerSky
-      var appStore = '#todo-app-store'
+      var appStore = 'https://apps.apple.com/app/peersky/id6819919591'
       var ua = navigator.userAgent
       // An iPad asks for desktop sites as a Mac, but it has a touch screen.
       var iOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)
       if (/Android/.test(ua)) location.replace(googlePlay)
       else if (!iOS) location.replace('../#downloads')
-      else if (appStore.indexOf('https://') === 0) location.replace(appStore)
+      else location.replace(appStore)
     })()
   </script>
   <!-- Tailwind (vendored) -->
@@ -66,17 +65,11 @@
     </header>
 
     <main>
-      <!-- What an iPhone shows until the App Store link is in. -->
-      <section id="ios" class="platform-card" aria-labelledby="ios-title">
-        <h2 id="ios-title" class="text-2xl font-bold">iOS</h2>
-        <p class="mt-2 text-gray-700">
-          PeerSky for iOS will be out soon. We'll announce it then, and it will show up here too.
-        </p>
-      </section>
-
       <!-- Without scripts nothing sends a phone or a computer on, so it gets links. -->
       <noscript>
         <section class="platform-card text-gray-700">
+          On an iPhone or iPad, get PeerSky on the
+          <a href="https://apps.apple.com/app/peersky/id6819919591" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">App Store</a>.
           On Android, get PeerSky on
           <a href="https://play.google.com/store/apps/details?id=xyz.p2plabs.peersky" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">Google Play</a>.
           On a computer, <a href="../#downloads" class="text-blue-600 hover:text-blue-500">download PeerSky for desktop</a>.
