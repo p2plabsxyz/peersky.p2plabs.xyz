@@ -72,7 +72,7 @@
         </figure>
         <p>Offline, you get the models already on your devices, and web search waits for the internet. Over the internet, now and then two devices behind strict routers can't reach each other.</p>
         <p>It's for anyone who'd rather not hand every question to a company: people with a laptop and a spare computer or two, students and writers, developers who want models of their own, and anyone whose internet comes and goes.</p>
-        <p>We built it because AI is becoming something people use all day, and it shouldn't have to live in a few companies' data centers. When we first tried it at home, on two computers, the second one said it had no model. The Mac with the model was on battery, and PeerSky had quietly stopped lending it. We plugged it in, and the answer came. These days AI Chat tells you why: "MacBook has a model but is not lending it now (on battery)."</p>
+        <p>We built it because AI is becoming something people use all day, and it shouldn't have to live in a few companies' data centers.</p>
         <p>You need PeerSky on your computer and your phone. Get it at <a href="../../#downloads">peersky.p2plabs.xyz</a>.</p>
 
         <h2>What a cloud AI does, and what your devices do instead</h2>
@@ -168,7 +168,7 @@
 
         <p>Each device tells the others what it has: memory, graphics card, models, how busy it is. When you ask something, PeerSky picks the fewest, closest devices that can hold the model, usually just one, so your phone can ask while the graphics card in your desktop answers. On Automatic, which is how it starts, PeerSky picks the model too, without asking any model first: a greeting goes to a small one, a proof to your biggest.</p>
         <p>A split buys memory, not speed. Every word passes through each device in it, so it only uses devices that reach each other quickly, and when one device can hold the model, one device runs it.</p>
-        <p>Lending is up to you. A computer lends what it can spare and keeps the rest for your apps: a 32 GB Mac lends about 23 GB, an 8 GB one about 2. Cap it, turn it off, or lend only while a laptop is plugged in.</p>
+        <p>Lending is up to you. A computer lends what it can spare and keeps the rest for your apps: a 32 GB Mac lends about 23 GB, an 8 GB one about 2. Cap it, turn it off, or lend only while a laptop is plugged in. Then, while it's on battery, your other devices say why it isn't answering: "MacBook has a model but is not lending it now (on battery)."</p>
 
         <h2>1. Make a mesh on your computer</h2>
         <p>In PeerSky on your computer, open Settings, then AI / LLMs. AI is on from the start, with PeerSky's own engine, which runs models right on your computer with <a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer">llama.cpp</a>. Press <strong>Get models</strong> to pick a starter model or search Hugging Face. Each model says how it would run here, from <strong>Runs well here</strong> to <strong>Tight fit here</strong>, and <strong>Needs your mesh</strong> when only your devices together can hold it.</p>
