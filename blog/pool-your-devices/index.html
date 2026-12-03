@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Akhilesh Thite" />
+  <meta name="description" content="How the AI mesh in PeerSky pools the devices you own into one AI computer: they find each other with a private code, on one Wi-Fi with no internet or across the world, run each question on the device that suits it, split a model too big for any one of them, and keep your chats on your devices. No account, no server and no monthly plan." />
+  <meta property="og:title" content="Pool your devices into one AI computer" />
+  <meta property="og:description" content="How the AI mesh in PeerSky pools the devices you own into one AI computer: they find each other with a private code, on one Wi-Fi with no internet or across the world, run each question on the device that suits it, split a model too big for any one of them, and keep your chats on your devices. No account, no server and no monthly plan." />
+  <meta property="og:url" content="https://peersky.p2plabs.xyz/blog/pool-your-devices/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://peersky.p2plabs.xyz/blog/pool-your-devices/banner.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="840" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pool your devices into one AI computer" />
+  <meta name="twitter:image" content="https://peersky.p2plabs.xyz/blog/pool-your-devices/banner.jpg" />
+  <link rel="shortcut icon" type="image/png" href="../../images/favicon.ico" />
+  <script>
+    // The theme goes on before anything is drawn: light, unless dark was picked here before.
+    (function () { var t = null; try { t = localStorage.getItem('theme') } catch (e) {} document.documentElement.dataset.theme = t === 'dark' ? 'dark' : 'light' })()
+  </script>
+  <link href="../../lib/tailwind.min.css" rel="stylesheet" />
+  <link href="../../site.css" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="PeerSky Blog" href="../feed.xml" />
+  <title>Pool your devices into one AI computer</title>
+</head>
+
+<body>
+  <header>
+    <div class="max-w-3xl mx-auto px-5 sm:px-10">
+      <nav class="page-nav" aria-label="Site">
+        <a class="back-link" href="../">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3 5 8l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          Blog
+        </a>
+        <theme-toggle></theme-toggle>
+      </nav>
+      <div class="post-header">
+        <h1>Pool your devices into one AI computer</h1>
+      </div>
+      <img class="post-banner" src="./banner.jpg" width="1600" height="840" alt="PeerSky's AI mesh settings on a laptop listing the devices in the mesh Home, the peer-llm chat in a terminal window with its blue bird, and AI Chat on a phone with an answer that ran on the laptop" />
+    </div>
+  </header>
+
+  <main>
+    <article class="max-w-3xl mx-auto px-5 sm:px-10">
+      <div class="post-body">
+        <p>Ask a cloud AI something and your question leaves your hands. It goes to a company's data center, runs on computers you'll never see, and you take their word for what happens to it next. The good models cost a monthly fee. And when the internet drops, so does the AI.</p>
+        <p>Meanwhile, the devices you already own sit idle most of the day. A laptop, a phone, maybe an old desktop with a decent graphics card, a Raspberry Pi in a drawer. Alone, each one runs what fits in its own memory. Together, they hold a lot more.</p>
+        <p>The AI mesh in PeerSky pools them into one AI computer you own. There's no account, no server and no monthly plan. Each question runs on whichever of your devices suits it best, or on several at once when a model is too big for any one of them. Your chats stay on your devices. We never see them.</p>
+        <p>And it works in two places. On the same Wi-Fi, your devices need no internet at all: when the internet is down, in a cabin, on a phone's hotspot with no data left. Over the internet, they find each other anywhere in the world, so your phone on a trip still reaches the desktop at home, directly, with no server in between.</p>
+        <figure class="diagram" role="img" aria-label="Two ways your devices reach each other. On the same Wi-Fi, your phone and your laptop find each other with no internet at all. Over the internet, your phone on a trip reaches your desktop at home, anywhere in the world. Either way they connect device to device, encrypted, with no server in between.">
+          <div class="dg-ways">
+            <div class="dg-node">
+              <svg aria-hidden="true" viewBox="0 0 128 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="32" rx="4" /><path d="M10 31h4" /><path d="M28 20h17M33 15l-5 5 5 5M69 20h17M81 15l5 5-5 5" /><path d="M48 18c5-4.5 13-4.5 18 0M51.5 22c3-2.7 8-2.7 11 0" /><circle cx="57" cy="26" r="1.2" /><rect x="95" y="8" width="26" height="18" rx="2.5" /><path d="M91 31h34" /></svg>
+              <strong>Same Wi-Fi, no internet</strong>
+              <span>A cabin, an outage, a hotspot with no data</span>
+            </div>
+            <div class="dg-node">
+              <svg aria-hidden="true" viewBox="0 0 128 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="32" rx="4" /><path d="M10 31h4" /><path d="M28 20h17M33 15l-5 5 5 5M69 20h17M81 15l5 5-5 5" /><circle cx="57" cy="20" r="8.5" /><path d="M48.5 20h17M57 11.5c-2.8 2.4-4.2 5.2-4.2 8.5s1.4 6.1 4.2 8.5c2.8-2.4 4.2-5.2 4.2-8.5s-1.4-6.1-4.2-8.5z" /><rect x="93" y="6" width="30" height="20" rx="2.5" /><path d="M108 26v6M101 34h14" /></svg>
+              <strong>Over the internet, anywhere</strong>
+              <span>Your phone on a trip, your desktop at home</span>
+            </div>
+          </div>
+          <p class="dg-key">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4" /><path d="m11 12 9-9M17 6l3 3M14 9l2 2" /></svg>
+            Either way, device to device and encrypted.
+          </p>
+        </figure>
+        <p>Offline, you get the models already on your devices, and web search waits for the internet. Over the internet, now and then two devices behind strict routers can't reach each other.</p>
+        <p>It's for anyone who'd rather not hand every question to a company: people with a laptop and a spare computer or two, students and writers, developers who want models of their own, and anyone whose internet comes and goes.</p>
+        <p>We built it because AI is becoming something people use all day, and it shouldn't have to live in a few companies' data centers. When we first tried it at home, on two computers, the second one said it had no model. The Mac with the model was on battery, and PeerSky had quietly stopped lending it. We plugged it in, and the answer came. These days AI Chat tells you why: "MacBook has a model but is not lending it now (on battery)."</p>
+        <p>You need PeerSky on your computer and your phone. Get it at <a href="../../#downloads">peersky.p2plabs.xyz</a>.</p>
+
+        <h2>What a cloud AI does, and what your devices do instead</h2>
+        <p>Take the data center out of AI and its jobs don't go away. Something still has to hold the model, run it, keep your chats and pick the computer that answers. In the AI mesh, your devices share those jobs.</p>
+        <div class="vs">
+          <div class="vs-row">
+            <h3>Where the model runs</h3>
+            <div class="vs-sides">
+              <p class="vs-side vs-server"><span>With a cloud AI</span>On the company's computers, in its data center.</p>
+              <p class="vs-side vs-p2p"><span>In the AI mesh</span>On your devices: the one that suits the question, or several together when a model is too big for one.</p>
+            </div>
+          </div>
+          <div class="vs-row">
+            <h3>Your chats</h3>
+            <div class="vs-sides">
+              <p class="vs-side vs-server"><span>With a cloud AI</span>On the company's servers, kept under its rules.</p>
+              <p class="vs-side vs-p2p"><span>In the AI mesh</span>On your devices, locked on disk.</p>
+            </div>
+          </div>
+          <div class="vs-row">
+            <h3>Finding each other</h3>
+            <div class="vs-sides">
+              <p class="vs-side vs-server"><span>With a cloud AI</span>Everyone connects to the same servers.</p>
+              <p class="vs-side vs-p2p"><span>In the AI mesh</span>Your devices meet on <a href="https://github.com/holepunchto/hyperdht" target="_blank" rel="noopener noreferrer">HyperDHT</a>, a public peer-to-peer network, at a meeting point made from your mesh's code. To anyone else it's a random number: it doesn't say what your mesh is or give away its code. On your Wi-Fi, <a href="https://github.com/p2plabsxyz/hyperdht-mdns" target="_blank" rel="noopener noreferrer">hyperdht-mdns</a> finds them too. Then they connect directly, encrypted.</p>
+            </div>
+          </div>
+          <div class="vs-row">
+            <h3>Letting devices in</h3>
+            <div class="vs-sides">
+              <p class="vs-side vs-server"><span>With a cloud AI</span>An account and a password.</p>
+              <p class="vs-side vs-p2p"><span>In the AI mesh</span>Your mesh's code is the only way in. Every connection proves it has the code without sending it.</p>
+            </div>
+          </div>
+          <div class="vs-row">
+            <h3>No internet</h3>
+            <div class="vs-sides">
+              <p class="vs-side vs-server"><span>With a cloud AI</span>Nothing works.</p>
+              <p class="vs-side vs-p2p"><span>In the AI mesh</span>On the same Wi-Fi, your devices still find each other and answer with the models they have.</p>
+            </div>
+          </div>
+          <div class="vs-row">
+            <h3>Who runs your questions</h3>
+            <div class="vs-sides">
+              <p class="vs-side vs-server"><span>With a cloud AI</span>The company's computers, every one of them.</p>
+              <p class="vs-side vs-p2p"><span>In the AI mesh</span>Only your devices. A stranger's only if you turn on the public mesh.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="diagram" role="img" aria-label="Your phone, your laptop, an old desktop and a Raspberry Pi find each other with your mesh's code and talk straight to each other, encrypted, each lending some of its memory. A model too big for any one of them is split by its layers: the laptop has the model file, leads and holds layers 1 to 53, and the desktop holds 54 to 80. Strangers' devices get nothing unless you turn on the public mesh, and never your files, pictures, notes or AI memory.">
+          <div class="dg-mesh">
+            <div class="dg-node">
+              <svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="4" width="16" height="32" rx="4" /><path d="M18 31h4" /></svg>
+              <strong>Your phone</strong>
+              <span>Asks, and runs small models</span>
+            </div>
+            <div class="dg-node">
+              <svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="8" width="26" height="18" rx="2.5" /><path d="M3 31h34" /></svg>
+              <strong>Your laptop</strong>
+              <span>Lends 23 GB</span>
+            </div>
+            <div class="dg-node">
+              <svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="6" width="30" height="20" rx="2.5" /><path d="M20 26v6M13 34h14" /></svg>
+              <strong>An old desktop</strong>
+              <span>Lends 12 GB</span>
+            </div>
+            <div class="dg-node">
+              <svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="28" height="22" rx="3" /><rect x="15" y="16" width="10" height="10" rx="1.5" /><path d="M10 10V6M15 10V6M20 10V6M25 10V6M30 10V6" /></svg>
+              <strong>A Raspberry Pi</strong>
+              <span>Lends 6 GB</span>
+            </div>
+          </div>
+          <p class="dg-key">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4" /><path d="m11 12 9-9M17 6l3 3M14 9l2 2" /></svg>
+            They find each other with your mesh's code and talk straight to each other, encrypted. No server in between.
+          </p>
+          <div class="dg-split">
+            <strong>A model too big for any one of them</strong>
+            <div class="dg-layers" aria-hidden="true">
+              <span style="flex: 53">Laptop: layers 1 to 53</span>
+              <span style="flex: 27">Desktop: 54 to 80</span>
+            </div>
+            <span>The laptop has the model file and leads. The desktop holds the rest in the memory it lends.</span>
+          </div>
+          <div class="dg-outsider">
+            <svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="13" r="6" /><path d="M8 34c1.5-7 6-10 12-10s10.5 3 12 10" /></svg>
+            <div>
+              <strong>Strangers' devices</strong>
+              <span>Nothing, unless you turn on the public mesh. Never your files, pictures, notes or AI memory</span>
+            </div>
+          </div>
+        </figure>
+
+        <p>Each device tells the others what it has: memory, graphics card, models, how busy it is. When you ask something, PeerSky picks the fewest, closest devices that can hold the model, usually just one, so your phone can ask while the graphics card in your desktop answers. On Automatic, which is how it starts, PeerSky picks the model too, without asking any model first: a greeting goes to a small one, a proof to your biggest.</p>
+        <p>A split buys memory, not speed. Every word passes through each device in it, so it only uses devices that reach each other quickly, and when one device can hold the model, one device runs it.</p>
+        <p>Lending is up to you. A computer lends what it can spare and keeps the rest for your apps: a 32 GB Mac lends about 23 GB, an 8 GB one about 2. Cap it, turn it off, or lend only while a laptop is plugged in.</p>
+
+        <h2>1. Make a mesh on your computer</h2>
+        <p>In PeerSky on your computer, open Settings, then AI / LLMs. AI is on from the start, with PeerSky's own engine, which runs models right on your computer with <a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer">llama.cpp</a>. Press <strong>Get models</strong> to pick a starter model or search Hugging Face. Each model says how it would run here, from <strong>Runs well here</strong> to <strong>Tight fit here</strong>, and <strong>Needs your mesh</strong> when only your devices together can hold it.</p>
+        <figure>
+          <img src="./models.jpg" width="1600" height="900" loading="lazy" alt="Get models in PeerSky's settings on a laptop, with recommended models marked Runs well here, Runs here and Tight fit here, and Local AI on a phone, with the models recommended for it and its best fit marked" />
+          <figcaption>Models that fit, on the computer and on the phone.</figcaption>
+        </figure>
+        <p>Then, under AI mesh, give your mesh a name, like Home, and press <strong>Create a mesh</strong>.</p>
+
+        <h2>2. Add your phone</h2>
+        <p>On the computer, press <strong>Add a device</strong> to show your mesh's code. On your phone, open Settings, then Local AI, and under Join your mesh, tap <strong>Scan code</strong> and point it at the screen, or send yourself the code and tap <strong>Paste code</strong>.</p>
+        <figure>
+          <img src="./join.jpg" width="1600" height="900" loading="lazy" alt="Add a device on the laptop showing the mesh's QR code and its code, and the phone asking Does the other device show this code? with Join" />
+          <figcaption>The laptop shows the code. The phone scans it or pastes it.</figcaption>
+        </figure>
+        <p>Keep that code to your own devices. Whoever has it can join, and their device could be handed your questions to run.</p>
+        <p>Now every device shows up on the computer and the phone, with what it lends and its models. Set one to <strong>Prefer</strong> to have it picked first, or to <strong>Never use</strong> to leave it out.</p>
+        <figure>
+          <img src="./settings.jpg" width="1600" height="1000" loading="lazy" alt="The mesh Home in Settings on the laptop, listing three devices with what each lends, its models and its round trip, and the same mesh under Your mesh on the phone, with Lend this phone" />
+          <figcaption>Every device in the mesh, with what it lends.</figcaption>
+        </figure>
+        <p>The phone runs small models too: a 4 GB iPhone has room for Qwen3.5 0.8B. With <strong>Lend this phone</strong> on, your other devices can use it while PeerSky is open there. Phones stick to small, whole models and never hold part of a split.</p>
+
+        <h2>3. Bring in the old computer</h2>
+        <p>That computer in the corner doesn't need PeerSky. <a href="https://github.com/p2plabsxyz/peer-llm" target="_blank" rel="noopener noreferrer">peer-llm</a>, the open source tool the AI mesh is built on, runs on any computer with Node.js 20 or later, Mac, Windows or Linux, a Raspberry Pi included. Copy the code from Add a device, then:</p>
+<pre><code>npm install -g @p2plabs/peer-llm
+peer-llm join &lt;code&gt;
+peer-llm serve</code></pre>
+        <p>It joins your mesh and lends its memory. Run plain <code>peer-llm</code> instead and you get a chat with your whole mesh right in the terminal, with PeerSky's blue bird to say hello. Under every answer it says which model wrote it, where, and how fast.</p>
+        <figure>
+          <img src="./cli.jpg" width="1600" height="1000" loading="lazy" alt="peer-llm's chat in a light terminal window: the blue bird, the mesh Home with 3 devices online, a question, and the answer with its model, device and speed under it" />
+          <figcaption>peer-llm in a terminal, in the same mesh.</figcaption>
+        </figure>
+        <p>Our Raspberry Pi 5 taught us something here. Its graphics chip made llama.cpp crash on the first try, so peer-llm now notices a graphics chip it can't start on and uses the processor instead. With a small model that's about 12 tokens a second (a token is a word or a piece of one). Not fast. It's a Pi.</p>
+
+        <h2>4. Ask anything</h2>
+        <p>AI Chat is one of PeerSky's apps, on your computer and your phone. Every answer is labeled with the model that wrote it and where it ran: this computer or this phone, another of your devices by name, or split across several.</p>
+        <p>Drop in a photo, a PDF or a text file, and on a computer a Word, Excel or PowerPoint file too. AI Chat reads them on your device, and a question with a file stays on your own devices. A model that reads pictures, like Qwen3.5, can tell you what's in a photo. And with a picture model on one of your computers, "draw a cat in the snow" comes back as a picture, on the phone too.</p>
+        <figure>
+          <img src="./chat.jpg" width="1600" height="900" loading="lazy" alt="AI Chat on the laptop with a picture attached and an answer about it, labeled with the model and the device it ran on, and AI Chat on the phone with an answer that ran on the laptop" />
+          <figcaption>Every answer says which model wrote it, and where.</figcaption>
+        </figure>
+        <p>Ask for a website and the answer shows a preview you can publish to Hyper. On the computer, a chat can work in a folder you pick, changing files there only after asking. And there's a voice mode on both: you talk, it answers out loud, with speech to text and voices that run on your device. Cut in and it stops to listen.</p>
+
+        <h2>Web search, and what leaves your device</h2>
+        <p>The globe by the message box is web search. With it on, the model writes a few search words, DuckDuckGo finds pages, your device reads the top four, and the answer cites them on cards above it. Ask about a place and a small OpenStreetMap map comes with it. Paste a link and AI Chat reads that page instead.</p>
+        <figure>
+          <img src="./web.jpg" width="1600" height="900" loading="lazy" alt="An AI Chat answer about a place on the laptop, with numbered source cards and a small OpenStreetMap map above it, and the same question on the phone, with its sources and map, answered on the laptop" />
+          <figcaption>Sources above the answer, and a map for a place.</figcaption>
+        </figure>
+        <p>With the globe off, only a question that clearly needs the web, like the news or the weather, turns it on, and the answer says so. DuckDuckGo sees your question and the search words, and it and the sites see your IP address, so a VPN helps. Your files never go to the search. The rest of the chat stays with your own model.</p>
+
+        <h2>It remembers, on your devices</h2>
+        <p>AI Chat keeps your past chats, locked on disk with your system's key store, like the Keychain on a Mac or an iPhone. A new question gets the bits of earlier chats that bear on it, so "which rivers did I ask about?" has an answer. The ghost button starts a chat that isn't kept at all, and Clear memory in Settings wipes the lot.</p>
+        <p>Turn on <strong>Share memory with my meshes</strong> on two of your devices and each can read what the other remembers, so your phone can answer "what did I work on in P2PMD on my Mac?" It's off until you turn it on, on each device, and it never reaches the public mesh.</p>
+        <figure>
+          <img src="./memory.jpg" width="1600" height="900" loading="lazy" alt="Share memory with my meshes on in the laptop's settings, which says iPhone 17e has it on now, and AI Chat on the phone answering what was worked on in P2PMD on the laptop, marked From what MacBook Air remembers" />
+          <figcaption>Your phone can ask what your computer remembers.</figcaption>
+        </figure>
+
+        <h2>Agents that do the legwork</h2>
+        <p>An agent is a helper you make once and keep. Give it instructions, the notes, files and links it should know, and what it may do: search the web, read pages, write your P2PMD notes, open tabs. PeerSky comes with two, Researcher and Notes helper. Mention a book to Notes helper, and it adds it to the list in your Reading list note.</p>
+        <p>It asks first. Changing a note or opening a tab waits for you to press <strong>Allow</strong>, with the whole change on screen, and nothing a web page says can press it for you.</p>
+        <figure>
+          <img src="./agents.jpg" width="1600" height="1000" loading="lazy" alt="Notes helper in AI Chat on the laptop with its steps and an ask to add Moby-Dick to the list in the Reading list note, with Allow and Don't allow" />
+          <figcaption>An agent asks before it writes.</figcaption>
+        </figure>
+        <p>Share one as an invite and it works on the other side, computer to phone or back, with its instructions but never its memory, notes or chats. Agents need a model that can use tools, like Qwen3.5 4B.</p>
+
+        <h2>AI right where you write</h2>
+        <p>The PeerSky home page has a Local AI bar, on your computer and your phone. Type a question and AI Chat opens with it, or tap the robot for AI Chat itself.</p>
+        <figure>
+          <img src="./home.jpg" width="1600" height="900" loading="lazy" alt="PeerSky's home page on the laptop with the Local AI bar, Search or chat with local AI, over the wallpaper, and the phone's start page with the same bar" />
+          <figcaption>The Local AI bar, on the computer and on the phone.</figcaption>
+        </figure>
+        <p>In P2PMD, <strong>Local AI</strong> under the note writes a new note, edits the one you have, or answers a question about it. An edit touches only the lines it changes, so whatever someone else types meanwhile stays put. Ask for slides and you get slides.</p>
+        <figure>
+          <img src="./p2pmd.jpg" width="1600" height="900" loading="lazy" alt="Local AI in P2PMD on the laptop writing into a note, with the model and the device in its status line, and a packing list Local AI wrote into a note in P2PMD on the phone" />
+          <figcaption>Local AI writes into the note as it goes.</figcaption>
+        </figure>
+        <p>PeerPad, PeerSky's code editor, does the same for web pages. Describe one and it builds it, and Undo takes it back.</p>
+        <figure>
+          <img src="./peerpad.jpg" width="1600" height="1000" loading="lazy" alt="PeerPad on the laptop with a page Local AI built, Focus Fizzle, its HTML, CSS and JavaScript beside the preview, and the status Done. The page is ready. with Undo" />
+          <figcaption>PeerPad builds the page from what you describe.</figcaption>
+        </figure>
+
+        <h2>Your own apps can use it too</h2>
+        <p>Each computer also serves your mesh to its own apps, at <code>http://127.0.0.1:11435</code>. It speaks the same API as Ollama and OpenAI, so apps made for them can point at it, and a request can run on any of your devices, a split model included. We pointed the ollama command itself at it, and it listed PeerSky's models and answered.</p>
+        <p>It listens only on your computer, and web pages from other sites can't call it. Any program on your computer can, though, so if that matters, turn off <strong>Local API</strong> in Settings.</p>
+        <figure>
+          <img src="./local-api.jpg" width="1600" height="500" loading="lazy" alt="A light terminal where the ollama command lists PeerSky's models and answers a question through PeerSky's local API" />
+          <figcaption>The ollama command, talking to PeerSky's local API.</figcaption>
+        </figure>
+
+        <h2>When a device drops out</h2>
+        <p>Devices come and go. A laptop sleeps, someone trips over a cable. It happened to us: with Automatic on, a question went to our iPhone, which had a small model loaded, and partway through, iOS ran it short of memory. The answer just stopped.</p>
+        <p>Now the answer moves. Another of your devices picks it up from where it stopped, and AI Chat says so under it: <strong>Continued on Laptop</strong>. We tested it the mean way. A model counts to 100, and when it reaches 40, we kill the device writing it. Sixty times, six different ways, with test devices on one Mac. All sixty answers reached 100, every number once and in order. With the model already loaded on another device, the gap was about a tenth of a second.</p>
+        <figure>
+          <img src="./continued.jpg" width="1600" height="600" loading="lazy" alt="An answer in AI Chat counting to 50, started on Studio, with Continued on Laptop under it" />
+          <figcaption>The device writing it went away. Another one finished it.</figcaption>
+        </figure>
+
+        <h2>How far it goes</h2>
+        <p>We measured it at home on November 26, on one Wi-Fi network: a MacBook Air with 32 GB, a Mac mini with 8 GB, a Raspberry Pi 5 and an iPhone 13 mini. In a quick test with a small model, the MacBook made about 160 tokens a second on its own, the Mac mini 73 and the Pi 12. Split across the two Macs, it made 32, slower than either alone. The Mac mini and the iPhone both turned down work for the others while their memory was short. Good. Your apps come first.</p>
+        <p>Big models are where splitting pays. A 70-billion-parameter model, squeezed to about two bits per weight, needs about 21 GB. Loaded on our MacBook Air alone, it pushed macOS into critical memory pressure in 11 seconds. In an emulation of the same home devices, with the Mac mini taking 15 of its 80 layers, it would run at about 3.7 tokens a second.</p>
+        <p>We also emulated much bigger meshes, up to 200 devices on one machine running the real peer-llm code, and in that emulation, three 128 GB Mac Studios in one city would run a trillion-parameter model at about 8 tokens a second.</p>
+
+        <h2>Strangers, only if you say so</h2>
+        <p>There's also a public mesh, where anyone running peer-llm can lend a model. It's off until you turn it on. <strong>Use public devices when mine can't</strong> sends a question to a stranger's device only when none of yours can answer it. That device reads the question, and nothing proves its answer is honest, so PeerSky never sends it your files, pictures, notes, pages, agents or AI memory.</p>
+        <p><strong>Run requests for others</strong> lends your computer to strangers, one question at a time each, never for a split. On the public mesh, strangers see your IP address, as in any peer-to-peer app.</p>
+        <p>And if you'd rather have none of it, turn off Enable AI in Settings, or Use AI on the phone. Every AI button goes away, the home bar too, and your devices stop lending.</p>
+
+        <h2>What people use it for</h2>
+        <div class="use-cases">
+          <div class="use-case">
+            <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5h15l9 9v29H13z" /><path d="M28 5v9h9M19 24h12M19 31h12M19 38h7" /></svg>
+            <div>
+              <h3>Your own files</h3>
+              <p>Ask about a lease, a paper or a pile of notes without uploading them anywhere.</p>
+            </div>
+          </div>
+          <div class="use-case">
+            <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="17" height="12" rx="2" /><rect x="26" y="10" width="17" height="12" rx="2" /><path d="M13.5 22v6h21v-6M24 28v8M16 40h16" /></svg>
+            <div>
+              <h3>Bigger models</h3>
+              <p>Pool a laptop and a desktop to run a model neither of them holds alone.</p>
+            </div>
+          </div>
+          <div class="use-case">
+            <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="38" height="32" rx="3" /><path d="m15 20-5 4 5 4M33 20l5 4-5 4M27 17l-6 14" /></svg>
+            <div>
+              <h3>Your own apps</h3>
+              <p>Point apps made for Ollama or OpenAI at your own models.</p>
+            </div>
+          </div>
+          <div class="use-case">
+            <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18c10-9 26-9 36 0M12 25c7-6 17-6 24 0M18 32c3.5-3 8.5-3 12 0" /><circle cx="24" cy="38" r="1.6" /></svg>
+            <div>
+              <h3>No internet, or far away</h3>
+              <p>On one Wi-Fi with the internet down, or from anywhere over the internet.</p>
+            </div>
+          </div>
+        </div>
+
+        <p>For the technical details, read:</p>
+        <ul>
+          <li>the <a href="https://github.com/p2plabsxyz/peer-llm" target="_blank" rel="noopener noreferrer">peer-llm README</a>, with its docs on <a href="https://github.com/p2plabsxyz/peer-llm/blob/main/docs/cli.md" target="_blank" rel="noopener noreferrer">the command</a>, <a href="https://github.com/p2plabsxyz/peer-llm/blob/main/docs/local-api.md" target="_blank" rel="noopener noreferrer">the local API</a> and <a href="https://github.com/p2plabsxyz/peer-llm/blob/main/docs/security.md" target="_blank" rel="noopener noreferrer">what is protected</a></li>
+          <li>the desktop docs on the <a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/docs/AI-Mesh.md" target="_blank" rel="noopener noreferrer">AI mesh</a> and on <a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/docs/LLM.md" target="_blank" rel="noopener noreferrer">AI and LLMs</a></li>
+          <li>the <a href="https://github.com/p2plabsxyz/peersky-mobile/blob/main/docs/ai-mesh.md" target="_blank" rel="noopener noreferrer">AI mesh on mobile</a></li>
+          <li>the privacy policies for <a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">desktop</a> and <a href="https://github.com/p2plabsxyz/peersky-mobile/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">mobile</a></li>
+        </ul>
+
+        <p class="post-end">That old computer in the corner has been waiting for something to do. Get PeerSky at <a href="../../#downloads">peersky.p2plabs.xyz</a>, make a mesh, and ask it something.</p>
+        <post-author name="akhilesh"></post-author>
+      </div>
+
+      <peersky-footer></peersky-footer>
+    </article>
+  </main>
+
+  <script src="../../components/footer.js"></script>
+  <script src="../../components/theme-toggle.js"></script>
+  <script src="../../components/post-author.js"></script>
+</body>
+
+</html>
