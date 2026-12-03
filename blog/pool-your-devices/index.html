@@ -51,8 +51,8 @@
         <p>Ask a cloud AI something and your question leaves your hands. It goes to a company's data center, runs on computers you'll never see, and you take their word for what happens to it next. The good models cost a monthly fee. And when the internet drops, so does the AI.</p>
         <p>Meanwhile, the devices you already own sit idle most of the day. A laptop, a phone, maybe an old desktop with a decent graphics card, a Raspberry Pi in a drawer. Alone, each one runs what fits in its own memory. Together, they hold a lot more.</p>
         <p>The AI mesh in PeerSky pools them into one AI computer you own. There's no account, no server and no monthly plan. Each question runs on whichever of your devices suits it best, or on several at once when a model is too big for any one of them. Your chats stay on your devices. We never see them.</p>
-        <p>And it works in two places. On the same Wi-Fi, your devices need no internet at all: when the internet is down, in a cabin, on a phone's hotspot with no data left. Over the internet, they find each other anywhere in the world, so your phone on a trip still reaches the desktop at home, directly, with no server in between.</p>
-        <figure class="diagram" role="img" aria-label="Two ways your devices reach each other. On the same Wi-Fi, your phone and your laptop find each other with no internet at all. Over the internet, your phone on a trip reaches your desktop at home, anywhere in the world. Either way they connect device to device, encrypted, with no server in between.">
+        <p>And it works in two places. On the same Wi-Fi, your devices need no internet at all: when the internet is down, in a cabin, on a phone's hotspot with no data left. Over the internet, they find each other anywhere in the world, so your phone on a trip still reaches the desktop at home, with no server in between. When a network keeps two of them apart, as some mobile networks do, another computer of yours passes the chat along, still encrypted, and can't read it.</p>
+        <figure class="diagram" role="img" aria-label="Two ways your devices reach each other. On the same Wi-Fi, your phone and your laptop find each other with no internet at all. Over the internet, your phone on a trip reaches your desktop at home, anywhere in the world. Either way only your own devices carry it, encrypted, with no server in between.">
           <div class="dg-ways">
             <div class="dg-node">
               <svg aria-hidden="true" viewBox="0 0 128 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="32" rx="4" /><path d="M10 31h4" /><path d="M28 20h17M33 15l-5 5 5 5M69 20h17M81 15l5 5-5 5" /><path d="M48 18c5-4.5 13-4.5 18 0M51.5 22c3-2.7 8-2.7 11 0" /><circle cx="57" cy="26" r="1.2" /><rect x="95" y="8" width="26" height="18" rx="2.5" /><path d="M91 31h34" /></svg>
@@ -67,7 +67,7 @@
           </div>
           <p class="dg-key">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4" /><path d="m11 12 9-9M17 6l3 3M14 9l2 2" /></svg>
-            Either way, device to device and encrypted.
+            Either way, only your own devices, encrypted.
           </p>
         </figure>
         <p>Offline, you get the models already on your devices, and web search waits for the internet. Over the internet, now and then two devices behind strict routers can't reach each other.</p>
@@ -96,7 +96,7 @@
             <h3>Finding each other</h3>
             <div class="vs-sides">
               <p class="vs-side vs-server"><span>With a cloud AI</span>Everyone connects to the same servers.</p>
-              <p class="vs-side vs-p2p"><span>In the AI mesh</span>Your devices meet on <a href="https://github.com/holepunchto/hyperdht" target="_blank" rel="noopener noreferrer">HyperDHT</a>, a public peer-to-peer network, at a meeting point made from your mesh's code. To anyone else it's a random number: it doesn't say what your mesh is or give away its code. On your Wi-Fi, <a href="https://github.com/p2plabsxyz/hyperdht-mdns" target="_blank" rel="noopener noreferrer">hyperdht-mdns</a> finds them too. Then they connect directly, encrypted.</p>
+              <p class="vs-side vs-p2p"><span>In the AI mesh</span>Your devices meet on <a href="https://github.com/holepunchto/hyperdht" target="_blank" rel="noopener noreferrer">HyperDHT</a>, a public peer-to-peer network, at a meeting point made from your mesh's code. To anyone else it's a random number: it doesn't say what your mesh is or give away its code. On your Wi-Fi, <a href="https://github.com/p2plabsxyz/hyperdht-mdns" target="_blank" rel="noopener noreferrer">hyperdht-mdns</a> finds them too. Then they connect directly, encrypted, or through another computer of yours when a network keeps them apart.</p>
             </div>
           </div>
           <div class="vs-row">
@@ -122,7 +122,7 @@
           </div>
         </div>
 
-        <figure class="diagram" role="img" aria-label="Your phone, your laptop, an old desktop and a Raspberry Pi find each other with your mesh's code and talk straight to each other, encrypted, each lending some of its memory. A model too big for any one of them is split by its layers: the laptop has the model file, leads and holds layers 1 to 53, and the desktop holds 54 to 80. Strangers' devices get nothing unless you turn on the public mesh, and never your files, pictures, notes or AI memory.">
+        <figure class="diagram" role="img" aria-label="Your phone, your laptop, an old desktop and a Raspberry Pi find each other with your mesh's code and talk to each other, encrypted, each lending some of its memory. A model too big for any one of them is split by its layers: the laptop has the model file, leads and holds layers 1 to 53, and the desktop holds 54 to 80. Strangers' devices get nothing unless you turn on the public mesh, and never your files, pictures, notes or AI memory.">
           <div class="dg-mesh">
             <div class="dg-node">
               <svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="4" width="16" height="32" rx="4" /><path d="M18 31h4" /></svg>
@@ -147,7 +147,7 @@
           </div>
           <p class="dg-key">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4" /><path d="m11 12 9-9M17 6l3 3M14 9l2 2" /></svg>
-            They find each other with your mesh's code and talk straight to each other, encrypted. No server in between.
+            They find each other with your mesh's code and talk to each other, encrypted. No server in between.
           </p>
           <div class="dg-split">
             <strong>A model too big for any one of them</strong>
