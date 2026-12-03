@@ -70,10 +70,10 @@
     {
       img: 'settings',
       tall: true,
-      label: 'No account',
+      label: 'AI mesh',
       tag: 'Desktop and mobile',
-      title: 'Nothing to sign up for',
-      text: "There is no account, and nothing about Alice is collected. Settings lists what each app keeps on her phone, so she can see it and remove it."
+      title: 'AI on your own devices',
+      text: 'Sam makes a mesh on his MacBook and joins it from his phone with a code. Settings lists his devices and the models on them. When he asks AI Chat on his phone, the model on his MacBook answers, and the chat is kept on his devices, not on a server.'
     },
     {
       img: 'widgets',
