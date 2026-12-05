@@ -1237,6 +1237,106 @@ html[data-theme="dark"] .post-card .press-preview.press-icons img {
   color: var(--muted);
 }
 
+/* The devices of one AI mesh: two by two on phones, in a row on wide screens. */
+.dg-mesh {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .dg-mesh { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Where an AI mesh works: on one Wi-Fi with no internet, and over the
+   internet. Each card's picture is two devices and what joins them. */
+.dg-ways {
+  display: grid;
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .dg-ways { grid-template-columns: 1fr 1fr; }
+}
+
+.dg-ways .dg-node svg {
+  width: 128px;
+  height: 40px;
+}
+
+/* A model split by its layers: one bar, a part for each device, as wide as
+   the layers it holds. */
+.dg-split {
+  margin-top: 14px;
+  padding: 14px 16px 16px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.dg-split strong {
+  display: block;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.dg-split > span {
+  display: block;
+  margin-top: 10px;
+  color: var(--body);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.dg-layers {
+  display: flex;
+  gap: 3px;
+  margin-top: 10px;
+}
+
+.dg-layers span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 10px 8px;
+  border-radius: 8px;
+  background: var(--accent-strong);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.dg-layers span + span {
+  background: #1e3a8a;
+}
+
+/* Commands to type, in posts. */
+.post-body code {
+  padding: 1px 5px;
+  border-radius: 6px;
+  background: var(--hover);
+  color: var(--ink);
+  font: 0.88em/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.post-body pre {
+  overflow-x: auto;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-2);
+}
+
+.post-body pre code {
+  padding: 0;
+  background: none;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
 .use-cases {
   display: grid;
   gap: 12px;

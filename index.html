@@ -153,7 +153,10 @@
           It works by leveraging multiple protocols like <a href="https://ipfs.tech/" target="_blank" rel="noopener noreferrer"
             class="text-blue-600 hover:text-blue-500">IPFS</a>, <a href="https://holepunch.to/" target="_blank" rel="noopener noreferrer"
             class="text-blue-600 hover:text-blue-500">Hypercore</a>, and <a href="https://bittorrent.org/introduction.html" target="_blank" rel="noopener noreferrer"
-            class="text-blue-600 hover:text-blue-500">BitTorrent</a>.
+            class="text-blue-600 hover:text-blue-500">BitTorrent</a>,
+          and its Local AI runs on <a href="https://github.com/p2plabsxyz/peer-llm" target="_blank" rel="noopener noreferrer"
+            class="text-blue-600 hover:text-blue-500">peer-llm</a>, P2P Labs' open source SDK that runs local models on your
+          own devices and joins them into one AI mesh.
           PeerSky also includes a set of built-in peer-to-peer applications available under
           <code class="bg-gray-200 px-1 rounded">peersky://p2p/</code>.
           These apps demonstrate how tools can run locally while publishing directly to the distributed web.
@@ -179,10 +182,10 @@
           added, further expanding its capabilities and appeal.
         </p>
         <p class="mt-2">
-          PeerSky also includes <a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/docs/LLM.md" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">local LLM</a> support.
-          Instead of routing your prompts through cloud providers or surveillance-based “AI browsers,” PeerSky lets apps talk to models running directly on your own device.
-          This means you can generate code, text, or metadata privately, offline, and publish it straight to the distributed web from your P2P apps.
-          The AI lives in your browser and on your hardware, not in a surveillance platform.
+          With <a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/docs/LLM.md" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">local LLM</a> support,
+          your prompts never go to a cloud provider or a surveillance-based “AI browser.” PeerSky’s apps, and yours, talk to
+          local models on your own devices, so you can write, ask and build privately, even offline, and publish the result straight to the
+          distributed web.
         </p>
         <p class="mt-2">
           PeerSky is designed for everyone, making it easy for <del>users</del> peers, who own their information, to explore the web while enhancing
@@ -354,7 +357,7 @@
                   </li>
                   <li>✅ <code class="bg-gray-200 px-1 rounded">peersky://p2p/ai-chat/</code>
                     <ul class="list-disc list-inside ml-5">
-                      <li>Chat with local AI models, with nothing leaving the device</li>
+                      <li>Chat with local models on your own devices (see <a href="#local-ai-desktop" class="text-blue-600 hover:text-blue-500">Local AI</a> below)</li>
                     </ul>
                   </li>
                   <li>✅ <code class="bg-gray-200 px-1 rounded">peersky://p2p/hyperdrive/</code>
@@ -419,13 +422,38 @@
                   <li>✅ About: version and release notes</li>
                 </ul>
               </li>
-              <li>
-                <strong><a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/docs/LLM.md" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">Local LLM</a> integration for P2P apps:</strong>
+              <li id="local-ai-desktop">
+                <strong><a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/docs/LLM.md" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">Local AI</a> (<code class="bg-gray-200 px-1 rounded">peersky://settings/llm</code>):</strong>
                 <ul class="list-disc list-inside ml-5">
-                  <li>✅ <code>window.llm</code> APIs (chat + streaming, complete)</li>
+                  <li>✅ Built in: local models run on this computer with <a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">llama.cpp</a>, with nothing else to install, no account and no server
+                    <ul class="list-disc list-inside ml-5">
+                      <li>Get models: the ones that fit this computer, or a search of Hugging Face</li>
+                      <li>Or Ollama, or another server that works with OpenAI</li>
+                    </ul>
+                  </li>
+                  <li>✅ The <a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/docs/AI-Mesh.md" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">AI mesh</a>, from <a href="https://github.com/p2plabsxyz/peer-llm" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">peer-llm</a>: your phones and computers run local models for each other, connected directly and encrypted
+                    <ul class="list-disc list-inside ml-5">
+                      <li>A model too big for one computer is split across several on the same network</li>
+                      <li>Lend this computer to your other devices, or only while it is plugged in</li>
+                      <li>On the same Wi-Fi it works with no internet, and over the internet your devices find each other anywhere</li>
+                      <li>Every answer says which model wrote it and where it ran</li>
+                      <li>Strangers' devices only if you turn on the public mesh</li>
+                    </ul>
+                  </li>
+                  <li>✅ AI Chat (<code class="bg-gray-200 px-1 rounded">peersky://p2p/ai-chat/</code>), ported from
+                    <a href="https://github.com/AgregoreWeb/website/blob/main/docs/examples/llm-chat.html" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">Agregore examples</a> with PeerSky updates
+                    <ul class="list-disc list-inside ml-5">
+                      <li>Web search with the globe, with the sources above the answer</li>
+                      <li>Voice mode: talk, and it answers out loud, with speech to text and voices that run on this computer</li>
+                      <li>Ask for a website: a live preview, and Publish puts it on <code class="bg-gray-200 px-1 rounded">hyper://</code></li>
+                    </ul>
+                  </li>
+                  <li>✅ Agents that keep their instructions, search the web, read your notes, drives and links, and ask before they change anything</li>
+                  <li>✅ Local AI in P2PMD: writes a new note, edits the note, or answers a question about it</li>
+                  <li>✅ A Local AI bar on the home page, which asks AI Chat</li>
+                  <li>✅ A local API for apps made for Ollama or OpenAI, on this computer only</li>
+                  <li>✅ <code>window.llm</code> APIs for P2P apps (chat + streaming, complete)</li>
                   <li>✅ Trusted-domain exposure (PeerSky-native + allowlist)</li>
-                  <li>✅ AI Chat app (<code class="bg-gray-200 px-1 rounded">peersky://p2p/ai-chat/</code>), ported from
-                    <a href="https://github.com/AgregoreWeb/website/blob/main/docs/examples/llm-chat.html" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">Agregore examples</a> with PeerSky updates</li>
                   <li>✅ P2P Editor integration (<code class="bg-gray-200 px-1 rounded">peersky://p2p/peerpad/</code>), with a new AI generator to generate code with AI</li>
                   <li>
                     ✅ <a href="https://github.com/p2plabsxyz/peersky-browser/issues/97" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">LLM Memory</a>
@@ -540,6 +568,11 @@
                   <li>✅ Reader View: a page's article on its own, in one column, at a text size you pick, with nothing from the page running</li>
                   <li>✅ Page zoom per tab, website text size, and pinch zoom on sites that block it</li>
                   <li>✅ Desktop view, printing and sharing a page</li>
+                  <li>✅ Full screen, from the menu with the phone on its side: the address bar, the bottom bar and the status bar go, and on Android its own bars too. A tap on the page shows the way out, and going back (the edge swipe, or Back on Android) leaves full screen first
+                    <ul class="list-disc list-inside ml-5">
+                      <li>A site's own full screen button works as it does in the phone's own browser, on an iPad too</li>
+                    </ul>
+                  </li>
                   <li>✅ Send to Your Devices: puts the page in your PeerChat chat with yourself, for your desktop or another phone</li>
                   <li>✅ Press and hold a link, a picture or a video: open it in a new or background tab, preview it, download it, copy or share it</li>
                   <li>✅ Burn Tabs and Data: closes every tab and clears history and cached data in one press</li>
@@ -554,7 +587,8 @@
                   </li>
                   <li>✅ iPhone
                     <ul class="list-disc list-inside ml-5">
-                      <li>Home screen widgets: PeerSky, with search, the P2P apps and your bookmarks, and PeerTunes, with what is playing</li>
+                      <li>An App Store link opens the App Store, a site sending you there included, after asking unless you tapped it</li>
+                      <li>Home screen widgets: PeerSky, with web search, the P2P apps and your bookmarks; Local AI, the bar that opens AI Chat ready for a question; and PeerTunes, with what is playing</li>
                       <li>Quick actions on the app icon: Paste and Go, New Tab, New Incognito Tab and App Icon</li>
                     </ul>
                   </li>
@@ -610,6 +644,8 @@
                   <li>✅ Keep a folder offline, with pause, resume and progress, and an option to download only on Wi-Fi</li>
                   <li>✅ Recent, with what you uploaded and fetched</li>
                   <li>✅ From your devices: private files from your other devices show up here on their own, and this phone's show up there, with a copy kept on your desktop</li>
+                  <li>✅ What your other devices add shows New, with a count on the Hyperdrive shortcut until you look</li>
+                  <li>✅ Show files, folders or both, and search by name once a list passes ten</li>
                 </ul>
               </li>
               <li>
@@ -617,6 +653,9 @@
                 <ul class="list-disc list-inside ml-5">
                   <li>✅ Notes you write together, live, over a Holesail tunnel</li>
                   <li>✅ Markdown preview, slides, math with KaTeX, and a two-column research paper preview</li>
+                  <li>✅ Export PDF: a research paper comes out on the same pages PeerSky Desktop prints, with its pictures and SVG charts, and its preview shows those very pages</li>
+                  <li>✅ Any other note looks the same in the preview as in its PDF and published page, with the desktop's fonts, tables and code</li>
+                  <li>✅ Local AI writes a new note, rewrites the note, or answers a question about it</li>
                   <li>✅ Templates for a research paper or a technical document</li>
                   <li>✅ Publish a note to <code class="bg-gray-200 px-1 rounded">hyper://</code></li>
                   <li>✅ The people in a note, who is editing, who wrote each line, and recent edits</li>
@@ -636,6 +675,7 @@
                   <li>✅ Rooms their creator can edit, and messages grouped by sender</li>
                   <li>✅ Message requests to accept or decline</li>
                   <li>✅ Invite links and QR codes, and invites sent through any app</li>
+                  <li>✅ Files from other apps: pick PeerSky in their share sheet, up to 10 at a time, and send them to one chat or several</li>
                   <li>✅ A profile with a name, a bio, a picture and a short ID</li>
                   <li>✅ Pinned and muted chats, unread counts and mention bubbles</li>
                   <li>✅ Online and away dots</li>
@@ -645,7 +685,7 @@
                       <li>Whoever made a room can remove anyone from it, and the removal reaches everyone in the room</li>
                       <li>Removing somebody moves the room to a new key that everyone else follows on their own, so the person removed cannot read on</li>
                       <li>Block or report anyone, from a message or their profile</li>
-                      <li>Groups hold back threats, slurs and adult links, and refuse explicit, violent or graphic pictures before they are sent</li>
+                      <li>Groups hold back threats, slurs and adult links, and refuse explicit, violent or graphic pictures before they are sent; whoever made a group picks which of these checks it keeps</li>
                     </ul>
                   </li>
                   <li>✅ Works on the same Wi-Fi with no internet</li>
@@ -658,8 +698,36 @@
                 <ul class="list-disc list-inside ml-5">
                   <li>✅ The click-wheel music player, for music from <code class="bg-gray-200 px-1 rounded">hyper://</code> drives, <code class="bg-gray-200 px-1 rounded">https://</code> links and files on the phone</li>
                   <li>✅ Plays in the background, with the track, artist and artwork on the lock screen</li>
+                  <li>✅ Keeps playing on Android with the phone locked, with the song and its buttons in the notification</li>
                   <li>✅ Shows when the sound goes to Bluetooth</li>
                   <li>✅ Plays from drives on the same Wi-Fi with no internet</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Local AI (<code class="bg-gray-200 px-1 rounded">peersky://p2p/ai-chat/</code>):</strong>
+                <ul class="list-disc list-inside ml-5">
+                  <li>✅ Local models that run on the phone, with no account and no server
+                    <ul class="list-disc list-inside ml-5">
+                      <li>Small models from Hugging Face, picked to fit the phone's memory and checked before they run</li>
+                      <li>Chats stay on your devices, locked on disk, and the ghost starts one that is not kept</li>
+                    </ul>
+                  </li>
+                  <li>✅ The <a href="https://github.com/p2plabsxyz/peersky-mobile/blob/main/docs/ai-mesh.md" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">AI mesh</a>, from <a href="https://github.com/p2plabsxyz/peer-llm" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-500">peer-llm</a>: your phones and computers run local models for each other, connected directly and encrypted
+                    <ul class="list-disc list-inside ml-5">
+                      <li>Join the mesh your PeerSky Desktop made: scan its code or paste it</li>
+                      <li>Lend this phone's model to your other devices, or only while it is charging</li>
+                      <li>On the same Wi-Fi it works with no internet, and over the internet your devices find each other anywhere</li>
+                      <li>Every answer says which model wrote it and where it ran</li>
+                      <li>Strangers' devices only if you turn on the public mesh</li>
+                    </ul>
+                  </li>
+                  <li>✅ Web search with the globe, with the sources above the answer</li>
+                  <li>✅ Voice mode: talk, and it answers out loud, with speech to text and voices that run on the phone</li>
+                  <li>✅ Agents that keep their instructions, read your notes, files and links, and ask before they change anything</li>
+                  <li>✅ Ask for a website: a live preview, and Publish to Hyper puts it on <code class="bg-gray-200 px-1 rounded">hyper://</code></li>
+                  <li>✅ A “Search or chat with local AI” bar on the home screen</li>
+                  <li>✅ <code>window.llm</code> for <code class="bg-gray-200 px-1 rounded">hyper://</code> pages, which ask you before their first prompt</li>
+                  <li>✅ Use AI, in Settings &gt; Local AI, turns all of it off</li>
                 </ul>
               </li>
               <li>
@@ -703,8 +771,6 @@
           <summary>🚧 Coming next</summary>
           <div class="fold-body">
             <ul class="list-disc list-inside space-y-1">
-              <li>A global peer-to-peer AI computer: an AI mesh where devices split a large model between them and run it together, instead of renting a cloud</li>
-              <li>Local private LLM search</li>
               <li>Web Monetization</li>
               <li>PeerChat
                 <ul class="list-disc list-inside ml-5">
@@ -829,7 +895,7 @@
         <details class="fold">
           <summary>What is PeerSky?</summary>
           <div class="fold-body">
-            <p>PeerSky is a gateway to the peer-to-peer web, not just a browser. It turns your computer or phone into a node (a server for the network), so pages, files, chats and notes can come from the people who have them rather than from one company’s server. The everyday web works as usual, and alongside it PeerSky carries a full ecosystem of apps built on the same idea: chat, shared notes, file sharing, a music player and, on desktop, a local AI.</p>
+            <p>PeerSky is a gateway to the peer-to-peer web, not just a browser. It turns your computer or phone into a node (a server for the network), so pages, files, chats and notes can come from the people who have them rather than from one company’s server. The everyday web works as usual, and alongside it PeerSky carries a full ecosystem of apps built on the same idea: chat, shared notes, file sharing, a music player and Local AI, which runs local models on your own devices.</p>
           </div>
         </details>
         <details class="fold">
