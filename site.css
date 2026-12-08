@@ -1313,6 +1313,113 @@ html[data-theme="dark"] .post-card .press-preview.press-icons img {
   background: #1e3a8a;
 }
 
+/* A table of systems against what they do: ticks and crosses, scrolling
+   sideways on a phone. */
+.cmp-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.cmp {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.cmp th,
+.cmp td {
+  padding: 7px 6px;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+  vertical-align: middle;
+}
+
+.cmp tbody tr:last-child th,
+.cmp tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.cmp thead th {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  vertical-align: bottom;
+}
+
+.cmp thead th small {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.cmp tbody th {
+  padding-left: 12px;
+  color: var(--body);
+  font-weight: 500;
+  text-align: left;
+}
+
+.cmp thead th:nth-child(2),
+.cmp tbody td:nth-child(2) {
+  background: var(--accent-soft);
+}
+
+.cmp thead th:nth-child(2) {
+  white-space: nowrap;
+}
+
+.cmp-y { color: var(--accent); font-weight: 700; }
+.cmp-n { color: var(--muted); }
+.cmp-p,
+.cmp-q { color: var(--body); font-weight: 600; }
+
+.cmp sup {
+  margin-left: 1px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.cmp-runs {
+  min-width: 560px;
+}
+
+.cmp-runs td {
+  text-align: left;
+}
+
+.cmp-runs th[scope="row"] {
+  width: 34%;
+}
+
+.cmp-runs td:last-child {
+  width: 1%;
+  white-space: nowrap;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.cmp-runs thead th {
+  text-align: left;
+}
+
+.cmp-runs thead th:nth-child(2),
+.cmp-runs tbody td:nth-child(2) {
+  background: none;
+}
+
+.cmp-note {
+  color: var(--muted);
+  font-size: 14px;
+}
+
 /* Commands to type, in posts. */
 .post-body code {
   padding: 1px 5px;
