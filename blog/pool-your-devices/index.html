@@ -11,6 +11,7 @@
   <meta property="og:description" content="The AI mesh in PeerSky, built on peer-llm, lets you run local AI from any of your devices by sharing their memory and compute, peer to peer and encrypted: on one Wi-Fi with no internet, or across the world by holepunching. No account, no server and no monthly plan." />
   <meta property="og:url" content="https://peersky.p2plabs.xyz/blog/pool-your-devices/" />
   <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="2026-12-10" />
   <meta property="og:image" content="https://peersky.p2plabs.xyz/blog/pool-your-devices/banner.jpg" />
   <meta property="og:image:width" content="1600" />
   <meta property="og:image:height" content="840" />
@@ -39,6 +40,7 @@
         <theme-toggle></theme-toggle>
       </nav>
       <div class="post-header">
+        <time class="post-date" datetime="2026-12-10">December 10, 2026</time>
         <h1>Why Owning AI Is a Fight for Our Humanity</h1>
       </div>
       <img class="post-banner" src="./banner.jpg" width="1600" height="840" alt="Twenty-four peer-llm chats in black terminal windows, from a simulated mesh of a Raspberry Pi, a Mac Studio, a laptop and a desktop: the Pi asks why the sky is blue, waits while the Mac Studio loads gpt-oss 120B, and gets the answer split across the other three" />
@@ -48,7 +50,7 @@
   <main>
     <article class="max-w-3xl mx-auto px-5 sm:px-10">
       <div class="post-body">
-        <p>AI is becoming something we use all day, and nearly all of it runs in data centers that take a lot to keep going. They used about 415 TWh of electricity in 2024, and the <a href="https://www.iea.org/reports/energy-and-ai" target="_blank" rel="noopener noreferrer">International Energy Agency</a> expects that to more than double by 2030, mostly because of AI. In the United States alone they went through <a href="https://doi.org/10.71468/P1WC7Q" target="_blank" rel="noopener noreferrer">66 billion liters of water</a> in 2023. And every question we ask ends up on someone else's computers, under someone else's rules. When American schools wanted to turn AI off for their students this fall, Google said its search would go with it, and <a href="https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools" target="_blank" rel="noopener noreferrer">parents in eight states are now in court</a> to get that choice back.</p>
+        <p>AI is becoming something we use all day, and nearly all of it runs in data centers that take a lot to keep going. They used about 485 TWh of electricity and about <a href="https://www.iea.org/reports/world-energy-outlook-2026" target="_blank" rel="noopener noreferrer">885 billion liters of water</a> in 2025, counting what it takes to make their power and chips, and the <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai" target="_blank" rel="noopener noreferrer">International Energy Agency</a> expects their electricity use to nearly double by 2030, mostly because of AI. In the United States they used <a href="https://doi.org/10.71468/P1RP4F" target="_blank" rel="noopener noreferrer">4.7% of all electricity</a> in 2024. And every question we ask ends up on someone else's computers, under someone else's rules. When American schools wanted to turn AI off for their students this fall, Google said its search would go with it, and <a href="https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools" target="_blank" rel="noopener noreferrer">parents in eight states are now in court</a> to get that choice back.</p>
         <p>Local models are no clean answer either. But AI, like climate change, can't simply be stopped; what we can still choose is who controls it. Soon most of what we know will reach us through AI. If someone else runs it, they quietly choose what we see and how we think about it. A model you run yourself still carries the choices of whoever trained it, but no one can change it under you or watch how you use it, and you can pick from many makers. Fighting to own our AI is fighting for our humanity.</p>
         <p>The devices we already own sit idle most of the day. For a long time we kept looking at an old desktop with a decent graphics card, a laptop that's always charging and a Raspberry Pi in a drawer, and thinking that together they could do this job themselves, if only they could find each other and share.</p>
         <p>So we built <a href="https://github.com/p2plabsxyz/peer-llm" target="_blank" rel="noopener noreferrer">peer-llm</a>, an open source tool that lets your devices share their memory and compute, and the AI mesh in PeerSky runs on it. You run local AI from any of your devices: your phone asks while the desktop answers, and a model too big for any one of them is split across several. There's no account, no server and no monthly plan, and your chats stay on your devices.</p>
@@ -360,6 +362,7 @@ peer-llm serve</code></pre>
 
         <p>For the technical details, read:</p>
         <ul>
+          <li>Our paper, <a href="https://p2plabs.xyz/papers/peer-llm/paper.pdf" target="_blank" rel="noopener noreferrer">A Peer-to-Peer Global AI Computer</a></li>
           <li>The peer-llm docs on <a href="https://github.com/p2plabsxyz/peer-llm/blob/main/docs/cli.md" target="_blank" rel="noopener noreferrer">the command</a>, <a href="https://github.com/p2plabsxyz/peer-llm/blob/main/docs/local-api.md" target="_blank" rel="noopener noreferrer">the local API</a> and <a href="https://github.com/p2plabsxyz/peer-llm/blob/main/docs/security.md" target="_blank" rel="noopener noreferrer">what is protected</a></li>
           <li>The desktop docs on the <a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/docs/AI-Mesh.md" target="_blank" rel="noopener noreferrer">AI mesh</a> and on <a href="https://github.com/p2plabsxyz/peersky-browser/blob/main/docs/LLM.md" target="_blank" rel="noopener noreferrer">AI and LLMs</a></li>
           <li>The <a href="https://github.com/p2plabsxyz/peersky-mobile/blob/main/docs/ai-mesh.md" target="_blank" rel="noopener noreferrer">AI mesh on mobile</a></li>
