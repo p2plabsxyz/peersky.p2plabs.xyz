@@ -70,10 +70,10 @@
     {
       img: 'settings',
       tall: true,
-      label: 'No account',
+      label: 'AI mesh',
       tag: 'Desktop and mobile',
-      title: 'Nothing to sign up for',
-      text: "There is no account, and nothing about Alice is collected. Settings lists what each app keeps on her phone, so she can see it and remove it."
+      title: 'AI on your own devices',
+      text: 'Sam makes a mesh on his MacBook and joins it from his phone with a code. Settings lists his devices and the models on them. When he asks AI Chat on his phone, the model on his MacBook answers, and the chat is kept on his devices, not on a server.'
     },
     {
       img: 'widgets',
@@ -98,11 +98,11 @@
       text: 'Carol reads a bird guide in her tent at night. The site never made a dark theme, so PeerSky makes one for it.'
     },
     {
-      img: 'p2pmd-dark',
-      label: 'Who wrote what',
-      tag: 'peersky://p2p/p2pmd/',
-      title: 'Every line shows its writer',
-      text: 'Late at night Bob adds "Camera and batteries" to the packing list. His line number turns his color, so Alice can see who added what.'
+      img: 'local-ai',
+      label: 'Local AI',
+      tag: 'peersky://p2p/ai-chat/',
+      title: 'Local models on your own devices',
+      text: "Sam asks how the northern lights form. His phone hands the question to the local model on his laptop, over a direct, encrypted link, and the answer comes back. The phone can run a small local model on its own too. There is no account, and no cloud ever sees the question."
     }
   ]
 

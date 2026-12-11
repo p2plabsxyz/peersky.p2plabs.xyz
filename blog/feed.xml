@@ -6,8 +6,16 @@
     <atom:link href="https://peersky.p2plabs.xyz/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and stories about PeerSky, the local-first P2P browser for desktop and mobile.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:00:00 GMT</lastBuildDate>
     <!-- Newest first. A new post goes here too, with the title, date and summary it has on the blog page. -->
+    <item>
+      <title>Why Owning AI Is a Fight for Our Humanity</title>
+      <link>https://peersky.p2plabs.xyz/blog/pool-your-devices/</link>
+      <guid isPermaLink="true">https://peersky.p2plabs.xyz/blog/pool-your-devices/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Run local AI from your phone, laptop, an old computer or even a Raspberry Pi, with all of them sharing their memory and compute, peer to peer and encrypted. Your chats stay on your devices.</description>
+      <content:encoded><![CDATA[<p><img src="https://peersky.p2plabs.xyz/blog/pool-your-devices/banner.jpg" width="1600" height="840" alt="Twenty-four peer-llm chats in black terminal windows, from a simulated mesh of a Raspberry Pi, a Mac Studio, a laptop and a desktop: the Pi asks why the sky is blue, waits while the Mac Studio loads gpt-oss 120B, and gets the answer split across the other three" /></p><p>Run local AI from your phone, laptop, an old computer or even a Raspberry Pi, with all of them sharing their memory and compute, peer to peer and encrypted. Your chats stay on your devices.</p><p><a href="https://peersky.p2plabs.xyz/blog/pool-your-devices/">Read the post</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>Torrents, right in your browser</title>
       <link>https://peersky.p2plabs.xyz/blog/torrents-in-your-browser/</link>
