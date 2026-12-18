@@ -542,6 +542,31 @@ kbd {
   background: var(--hover);
 }
 
+/* Donate: a pill like the others, with a blue heart in the site's blue. */
+.top-nav .nav-donate {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-heart {
+  fill: var(--accent);
+}
+
+/* On a phone the pills sit closer, and wrap on a very narrow screen, so
+   none goes off the left edge. */
+@media (max-width: 420px) {
+  .top-nav {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .top-nav > a,
+  .nav-menu summary {
+    padding: 6px 10px;
+  }
+}
+
 /* Positioned, so it paints above the hero's dot grid. */
 .back-link {
   position: relative;
