@@ -40,7 +40,7 @@
         <theme-toggle></theme-toggle>
       </nav>
       <div class="post-header">
-        <time class="post-date" datetime="2026-12-10">December 10, 2026</time>
+        <span class="post-date"><time datetime="2026-12-10">December 10, 2026</time>, updated <time datetime="2026-12-20">December 20, 2026</time></span>
         <h1>Why Owning AI Is a Fight for Our Humanity</h1>
       </div>
       <img class="post-banner" src="./banner.jpg" width="1600" height="840" alt="Twenty-four peer-llm chats in black terminal windows, from a simulated mesh of a Raspberry Pi, a Mac Studio, a laptop and a desktop: the Pi asks why the sky is blue, waits while the Mac Studio loads gpt-oss 120B, and gets the answer split across the other three" />
@@ -193,7 +193,7 @@
         <p>The phone runs small models too: a 4 GB iPhone has room for Qwen3.5 0.8B. With <strong>Lend this phone</strong> on, your other devices can use it while PeerSky is open there. Phones stick to small, whole models and never hold part of a split.</p>
 
         <h2>3. Bring in the old computer</h2>
-        <p>That computer in the corner doesn't need PeerSky. peer-llm runs on any computer with Node.js 20 or later, Mac, Windows or Linux, a Raspberry Pi included. Copy the code from <strong>Add a device</strong>, then:</p>
+        <p>That computer in the corner doesn't need PeerSky. peer-llm runs on any computer with Node.js 22 or later, Mac, Windows or Linux, a Raspberry Pi included. Copy the code from <strong>Add a device</strong>, then:</p>
 <pre><code>npm install -g @p2plabs/peer-llm
 peer-llm join &lt;code&gt;
 peer-llm serve</code></pre>
@@ -266,6 +266,7 @@ peer-llm serve</code></pre>
         <h2>When a device drops out</h2>
         <p>Devices come and go. A laptop sleeps, someone trips over a cable. It happened to us: with <strong>Automatic</strong> on, a question went to our iPhone, which had a small model loaded, and partway through, iOS ran it short of memory. The answer just stopped.</p>
         <p>Now the answer moves. Another of your devices picks it up from where it stopped, and AI Chat says so under it: <strong>Continued on Laptop</strong>. We tested it the mean way. A model counts to 100, and when it reaches 40, we kill the device writing it. Sixty times, six different ways, with test devices on one Mac. All sixty answers reached 100, every number once and in order. With the model already loaded on another device, the gap was about a tenth of a second.</p>
+        <p>We tried it on bigger hardware too. With DeepSeek V4 Flash, a 284B model, split over two rented GPUs, we killed one of the machines mid-answer 7 times, once with two answers streaming through it. All 8 answers finished. A split takes longer to recover than a whole model does: the GPU left has to load the whole model by itself, so each answer went on 48 seconds to 3 minutes after the kill, at about 7 tokens a second.</p>
         <figure>
           <img src="./continued.jpg" width="1600" height="600" loading="lazy" alt="An answer in AI Chat counting to 50, started on Studio, with Continued on Laptop under it" />
           <figcaption>The device writing it went away. Another one finished it.</figcaption>
@@ -279,6 +280,8 @@ peer-llm serve</code></pre>
               <tr><th scope="col">What we ran</th><th scope="col">What happened</th><th scope="col">How</th></tr>
             </thead>
             <tbody>
+              <tr><th scope="row">DeepSeek V4 Flash (284B) split over two rented GPUs in Texas</th><td>About 40 tokens a second, first word in 0.69 seconds. With no guessing ahead on either, 27 to 28 tokens a second against 7 on one of the GPUs with the rest in RAM, about 4 times as fast</td><td>Measured</td></tr>
+              <tr><th scope="row">One of those two machines killed mid-answer, 7 times</th><td>All 8 answers finished, the other GPU carrying the model alone after each kill</td><td>Measured</td></tr>
               <tr><th scope="row">A small model (Qwen3.5 0.8B) at home, on one Wi-Fi</th><td>MacBook Air alone 162 tokens a second, Mac mini 73, Raspberry Pi 5 12. Split across the two Macs, 32</td><td>Measured</td></tr>
               <tr><th scope="row">A 70B model at two bits (21 GB) on the MacBook Air alone</th><td>1.4 tokens a second with other work running. On a quiet Mac, critical memory pressure in 11 seconds</td><td>Measured</td></tr>
               <tr><th scope="row">The same 70B split over our home devices</th><td>3.7 tokens a second over the MacBook and Mac mini, 0.55 with the Pi in it too</td><td>Measured</td></tr>
@@ -315,7 +318,7 @@ peer-llm serve</code></pre>
               <tr><th scope="row">Ollama API</th><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-n"><span aria-label="no">✗</span></td></tr>
               <tr><th scope="row">Reads pictures</th><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-y"><span aria-label="yes">✓</span><sup>f</sup></td></tr>
               <tr><th scope="row">Makes pictures</th><td class="cmp-y"><span aria-label="yes">✓</span><sup>d</sup></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-p"><span aria-label="partly">~</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-n"><span aria-label="no">✗</span></td></tr>
-              <tr><th scope="row">Hears you</th><td class="cmp-p"><span aria-label="partly">~</span><sup>e</sup></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-q"><span aria-label="not stated">?</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-y"><span aria-label="yes">✓</span><sup>f</sup></td></tr>
+              <tr><th scope="row">Hears you</th><td class="cmp-p"><span aria-label="partly">~</span><sup>e</sup></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-y"><span aria-label="yes">✓</span><sup>f</sup></td></tr>
               <tr><th scope="row">Speaks</th><td class="cmp-p"><span aria-label="partly">~</span><sup>e</sup></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span></td><td class="cmp-y"><span aria-label="yes">✓</span><sup>f</sup></td></tr>
               <tr><th scope="row">Video</th><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span><sup>g</sup></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-n"><span aria-label="no">✗</span></td><td class="cmp-y"><span aria-label="yes">✓</span><sup>g</sup></td><td class="cmp-y"><span aria-label="yes">✓</span><sup>f</sup></td></tr>
             </tbody>
