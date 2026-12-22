@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Akhilesh Thite" />
+  <meta name="description" content="What PeerSky is and how it started, and easy steps for each of its apps: Local AI, PeerChat, PeerTunes, Hyperdrive, P2PMD and torrents." />
+  <meta property="og:title" content="PeerSky Tutorials" />
+  <meta property="og:description" content="What PeerSky is and how it started, and easy steps for each of its apps." />
+  <meta property="og:url" content="https://peersky.p2plabs.xyz/tutorials/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://peersky.p2plabs.xyz/images/link-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://peersky.p2plabs.xyz/images/link-card.png" />
+  <link rel="shortcut icon" type="image/png" href="../images/favicon.ico" />
+  <script>
+    // The theme goes on before anything is drawn: light, unless dark was picked here before.
+    (function () { var t = null; try { t = localStorage.getItem('theme') } catch (e) {} document.documentElement.dataset.theme = t === 'dark' ? 'dark' : 'light' })()
+  </script>
+  <link href="../lib/tailwind.min.css" rel="stylesheet" />
+  <link href="../site.css" rel="stylesheet" />
+  <title>Tutorials · PeerSky</title>
+</head>
+
+<body>
+  <header>
+    <div class="max-w-4xl mx-auto px-5 sm:px-10">
+      <nav class="page-nav" aria-label="Site">
+        <a class="back-link" href="../">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3 5 8l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          Back to PeerSky
+        </a>
+        <theme-toggle></theme-toggle>
+      </nav>
+      <h1 class="page-title">Tutorials</h1>
+      <p class="page-lede">New to PeerSky? Start here. We made this page for people who aren't technical. You don't need to know how any of it works, just follow the steps.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="max-w-4xl mx-auto px-5 sm:px-10">
+      <!-- The steps come from the blog posts and the apps' own help. The words
+           in bold are the buttons as they are on screen, so change them here
+           when an app changes them. -->
+      <section class="tips-hero" id="what-is-peersky" aria-labelledby="hero-title">
+        <img class="tips-hero-bird" src="../images/logo.png" width="480" height="480" alt="" />
+        <div class="tips-hero-text">
+          <h2 id="hero-title">What is PeerSky?</h2>
+          <p>PeerSky is a web browser we started building in 2023. The idea was simple: when you send a file to a friend, it should go straight to them, not through a big company's computers first. That June we showed it at DWeb Camp, in the California redwoods.</p>
+          <p><strong>Our vision</strong> is an internet that belongs to the people who use it. Right now a handful of big companies run most of it. All power corrupts, so power should be distributed, and you shouldn't have to be good with computers to have your share. That's how we want to save the internet, one peer at a time. A peer is any device with PeerSky on it, yours included.</p>
+          <p>Today PeerSky runs on computers and phones, and the websites you already use open in it like they always have. It also comes with its own apps: a chat, notes you can write with other people, a music player, a home for your files, and an AI that runs on your own devices. There's no account to make, there are no ads, and we don't collect anything about you. It's free, and anyone can read the code.</p>
+          <p>One thing takes a little getting used to. No company holds a copy of your files, so when a friend opens something you shared, it comes from your device. Keep PeerSky open until they have it.</p>
+          <a class="tips-hero-cta" href="../#downloads">Get PeerSky</a>
+        </div>
+      </section>
+
+      <h2 class="tips-heading">Get to know PeerSky</h2>
+      <p class="tips-lede">Pick an app and follow the steps. You'll find the apps on the PeerSky home page, the one a new tab opens. The words in bold are what you'll see on your screen.</p>
+
+      <div class="collections">
+        <details class="collection" id="local-ai">
+          <summary>
+            <span class="collection-icon is-ai" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3" /><path d="M12 8V5.5" /><circle cx="12" cy="4" r="1.5" /><path d="M9 13v1.5M15 13v1.5M2 13v3M22 13v3" /></svg></span>
+            <span class="collection-text">
+              <span class="collection-title">Local AI</span>
+              <span class="collection-sub">Your own AI, on your own devices</span>
+            </span>
+            <svg class="collection-chevron" aria-hidden="true" width="18" height="18" viewBox="0 0 10 10" fill="none"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <div class="collection-body">
+            <p class="collection-intro">With most AI apps, whatever you ask goes to a company's computers. This one runs on your own laptop or phone, and your chats stay there. Once it's set up, it works without internet.</p>
+            <ul class="tips" role="list">
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/pool-your-devices/models.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Get models in PeerSky's settings on a laptop, with the models recommended for that computer, and the Local AI settings on a phone with small models that fit it" /></div>
+                <div class="tip-body">
+                  <h3>Get your first model</h3>
+                  <p>The model is the part that does the thinking. It's one big file, and you only download it once.</p>
+                  <h4 class="steps-for">On your computer</h4>
+                  <ol class="steps">
+                    <li>Open <strong>Settings</strong>, the gear at the top right, and go to <strong>AI / LLMs</strong>.</li>
+                    <li>Press <strong>Get models</strong>.</li>
+                    <li>Find one that says <strong>Runs well here</strong> and press <strong>Download</strong>.</li>
+                  </ol>
+                  <h4 class="steps-for">On your phone</h4>
+                  <ol class="steps">
+                    <li>Tap the three dots, then <strong>Settings</strong>, then <strong>Local AI</strong>.</li>
+                    <li>Look for <strong>Best fit for this phone</strong> and tap <strong>Download</strong> next to it.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/pool-your-devices/chat.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="AI Chat on a laptop answering a question about a photo, labeled with the model and the device it ran on, and AI Chat on a phone with an answer that ran on the laptop" /></div>
+                <div class="tip-body">
+                  <h3>Ask it something</h3>
+                  <p>AI Chat works like any other chat. Each answer says which model wrote it and which of your devices it ran on.</p>
+                  <ol class="steps">
+                    <li>Press the robot on the PeerSky home page to open AI Chat.</li>
+                    <li>Type your question and send it.</li>
+                    <li>To ask about a photo or a PDF, add it with the paperclip.</li>
+                    <li>If you'd rather talk, press the soundwave. The first time, it needs to download a voice.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/pool-your-devices/home.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="PeerSky's home page on a laptop and on a phone, each with the Local AI bar" /></div>
+                <div class="tip-body">
+                  <h3>Ask from the home page</h3>
+                  <p>This is the quick way to ask. It also looks on the web.</p>
+                  <ol class="steps">
+                    <li>Open a new tab.</li>
+                    <li>Type your question in the <strong>Search or chat with local AI</strong> bar.</li>
+                    <li>Press Enter. AI Chat opens and starts answering.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/pool-your-devices/web.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="AI Chat answering why the sky is blue, with its sources on cards above the answer, on a laptop and on a phone" /></div>
+                <div class="tip-body">
+                  <h3>Look things up on the web</h3>
+                  <p>A model only knows what it learned before you downloaded it. For today's news or the weather, it has to go and look.</p>
+                  <ol class="steps">
+                    <li>In AI Chat, look at the globe by the message box. If it's gray, press it to turn it on.</li>
+                    <li>Ask your question. The search goes through DuckDuckGo.</li>
+                    <li>To read the pages it used, press the cards above the answer.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/pool-your-devices/agents.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Notes helper in AI Chat, asked to add a line about photosynthesis to a note, showing the line and waiting on Allow or Don't allow" /></div>
+                <div class="tip-body">
+                  <h3>Give a job to an agent</h3>
+                  <p>An agent is a helper with one job, like looking after your notes. It asks you before it changes anything.</p>
+                  <ol class="steps">
+                    <li>In AI Chat, find <strong>Agents</strong> in the list. On a phone, tap the clock at the top left first.</li>
+                    <li>Pick <strong>Notes helper</strong> or <strong>Researcher</strong>, then <strong>New chat</strong>, and say what you need.</li>
+                    <li>It shows you the exact change it wants to make. Press <strong>Allow</strong> or <strong>Don't allow</strong>.</li>
+                  </ol>
+                  <p>To make your own, press the plus next to <strong>Agents</strong> on a computer or <strong>New agent</strong> on a phone.</p>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/pool-your-devices/join.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Add a device on a laptop showing the mesh's QR code, and a phone asking whether the other device shows the same code, with Join" /></div>
+                <div class="tip-body">
+                  <h3>Let your phone borrow your computer's AI</h3>
+                  <p>Your computer can run a much bigger model than your phone can. Put them both in an AI mesh, a group of your own devices that share their AI, and your phone can use it while PeerSky is open on the computer.</p>
+                  <h4 class="steps-for">On your computer</h4>
+                  <ol class="steps">
+                    <li>Open <strong>Settings</strong>, then <strong>AI / LLMs</strong>.</li>
+                    <li>Under <strong>AI mesh</strong>, type a name, like Home, and press <strong>Create a mesh</strong>.</li>
+                    <li>Press <strong>Add a device</strong>. A code comes up.</li>
+                  </ol>
+                  <h4 class="steps-for">On your phone</h4>
+                  <ol class="steps">
+                    <li>Tap the three dots, then <strong>Settings</strong>, then <strong>Local AI</strong>.</li>
+                    <li>Tap <strong>Scan code</strong> and point your phone at the code on the computer. It joins by itself.</li>
+                  </ol>
+                  <p>Keep the code to your own devices. Anyone who has it can join.</p>
+                </div>
+              </li>
+            </ul>
+            <ul class="tips tips-notes" role="list">
+              <li class="tip tip-note">
+                <h3>When there's no internet</h3>
+                <p>Your devices still find each other on the same Wi-Fi, and answer with the models they already have.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>A chat it won't remember</h3>
+                <p>AI Chat keeps your past chats on your device. For one you don't want kept, press the ghost at the top before you start.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Strangers' computers</h3>
+                <p>There's a public mesh too, where people lend a model to each other. It's off until you turn it on. A stranger's computer only gets a question when none of yours can answer it, and never one with your files, notes or AI memory.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Don't want AI at all?</h3>
+                <p>Fine by us. Turn off <strong>Enable AI</strong> in PeerSky's settings on a computer, or <strong>Use AI</strong> on a phone, and the AI buttons go away.</p>
+              </li>
+            </ul>
+            <a class="collection-more" href="../blog/pool-your-devices/">Read the post: Why Owning AI Is a Fight for Our Humanity <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+
+        <details class="collection" id="peerchat">
+          <summary>
+            <span class="collection-icon is-chat" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" /><path d="M8 9h8M8 12.5h5" /></svg></span>
+            <span class="collection-text">
+              <span class="collection-title">PeerChat</span>
+              <span class="collection-sub">Chat without giving out your number</span>
+            </span>
+            <svg class="collection-chevron" aria-hidden="true" width="18" height="18" viewBox="0 0 10 10" fill="none"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <div class="collection-body">
+            <p class="collection-intro">There's nothing to sign up for, you just pick a name. Messages are encrypted and go straight from your device to your friend's. The one catch is that you both need to be online for a message to arrive, so keep PeerSky open.</p>
+            <ul class="tips" role="list">
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/chats-on-your-devices/invite.jpg" width="1600" height="876" loading="lazy" decoding="async" alt="A PeerChat room's info on a desktop, with its invite link, rules and members, and a phone asking Join this chat?" /></div>
+                <div class="tip-body">
+                  <h3>Start a group and invite people</h3>
+                  <p>One link lets your friends in, once they have PeerSky. On a computer, a group is called a room.</p>
+                  <h4 class="steps-for">On your computer</h4>
+                  <ol class="steps">
+                    <li>Open <strong>PeerChat</strong> and press <strong>New Room</strong>.</li>
+                    <li>Give it a name and press <strong>Create</strong>.</li>
+                    <li>Press the room's name at the top, then press <strong>Copy</strong> next to <strong>Invite Link</strong> and send it.</li>
+                  </ol>
+                  <h4 class="steps-for">On your phone</h4>
+                  <ol class="steps">
+                    <li>Open <strong>PeerChat</strong> and tap <strong>Create group</strong>.</li>
+                    <li>Give it a name and tap <strong>Create</strong>.</li>
+                    <li>Tap the share button at the top right and send the link.</li>
+                  </ol>
+                  <p>Send it only to people you want there. Anyone with the link can join.</p>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic" style="--pic-bg: #e4f5ef"><img src="../blog/chats-on-your-devices/banner.jpg" width="1600" height="840" loading="lazy" decoding="async" alt="A PeerChat room on a desktop and on a phone, with replies, a mention and a photo of a lake" /></div>
+                <div class="tip-body">
+                  <h3>Reply, react or send a photo</h3>
+                  <p>All of this works the same in a group and with one person.</p>
+                  <ol class="steps">
+                    <li>Press and hold a message on a phone, or right-click it on a computer.</li>
+                    <li>Pick <strong>Reply</strong>, or react with an emoji.</li>
+                    <li>To send a photo or a file, press the paperclip by the message box.</li>
+                    <li>In a busy group, type @ and a name so that person notices.</li>
+                  </ol>
+                </div>
+              </li>
+            </ul>
+            <ul class="tips tips-notes" role="list">
+              <li class="tip tip-note">
+                <h3>Write to one person</h3>
+                <p>Press someone's name in a group, then <strong>Message</strong>. They get a request, and once they press <strong>Accept</strong> you can chat.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>When the internet goes down</h3>
+                <p>People on the same Wi-Fi can keep chatting. We tried it by <a href="https://mastodon.social/@akhileshthite/117408052537648097" target="_blank" rel="noopener noreferrer">pulling the cable out of our modem</a>, and the chat kept going.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>New people can't read old messages</h3>
+                <p>New rooms change the lock every hour. Someone who joins this evening can't open what you wrote this morning.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>If someone bothers you</h3>
+                <p>On a phone, press and hold their message to block or report them. On a computer, open their profile. Whoever made the group can also remove them, and picks its filters.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Your chats on every device</h3>
+                <p>Link your devices and the same chats show up on all of them. Send a page to your devices from the phone's menu, and a chat called <strong>You</strong> shows up for sending things to yourself.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Come say hi</h3>
+                <p>The first time you open PeerChat, you land in our public room, P2P Republic (Peer-to-Peer Republic on a phone). Say hi, or leave it if it's not for you. <a href="../peerchat/">Its invite page</a> gets you back in.</p>
+              </li>
+            </ul>
+            <a class="collection-more" href="../blog/chats-on-your-devices/">Read the post: Chats that live on your devices, not on a server <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+
+        <details class="collection" id="peertunes">
+          <summary>
+            <span class="collection-icon is-tunes" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17V6l10-2v11" /><circle cx="6.5" cy="17" r="2.5" /><circle cx="16.5" cy="15" r="2.5" /></svg></span>
+            <span class="collection-text">
+              <span class="collection-title">PeerTunes</span>
+              <span class="collection-sub">Play the songs you own</span>
+            </span>
+            <svg class="collection-chevron" aria-hidden="true" width="18" height="18" viewBox="0 0 10 10" fill="none"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <div class="collection-body">
+            <p class="collection-intro">With a streaming app, you pay every month to borrow your music. PeerTunes plays the music files you already have, with no ads, and a song stays until you delete it.</p>
+            <ul class="tips" role="list">
+              <li class="tip">
+                <div class="tip-pic" style="--pic-bg: #f9f2e8"><img src="../blog/replace-music-streaming/banner.jpg" width="1600" height="840" loading="lazy" decoding="async" alt="PeerTunes on a laptop showing an album, and on a phone flipping through album covers" /></div>
+                <div class="tip-body">
+                  <h3>Add your songs</h3>
+                  <p>That old folder of MP3s is a good place to start.</p>
+                  <ol class="steps">
+                    <li>Open <strong>PeerTunes</strong> and pick <strong>Add Music</strong>.</li>
+                    <li>Choose <strong>Upload Folder</strong> or <strong>Upload Files</strong>. On a computer you can also drop songs on the page.</li>
+                    <li>Look under <strong>Music</strong>. They're there, with their covers.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/replace-music-streaming/zipify.jpg" width="1600" height="1060" loading="lazy" decoding="async" alt="Zipify Tunes in PeerSky with a playlist file chosen, the MP3 quality set to Best, and a Download MP3s button" /></div>
+                <div class="tip-body">
+                  <h3>Bring a playlist from a streaming app</h3>
+                  <p>Zipify Tunes is a free tool that turns a playlist into MP3s on your computer. Setting it up means typing a few commands, so you may want a friend's help the first time.</p>
+                  <ol class="steps">
+                    <li>In <strong>Add Music</strong>, pick <strong>Zipify Tunes</strong>. <a href="https://github.com/akhileshthite/zipify-tunes" target="_blank" rel="noopener noreferrer">Its GitHub page</a> explains the setup, and how to save your playlist as a file.</li>
+                    <li>In Zipify Tunes, choose that file and press <strong>Download MP3s</strong>.</li>
+                    <li>Open the songs.zip it saves, and add the songs inside to PeerTunes.</li>
+                  </ol>
+                  <p>It's for your own personal use. Respect copyright, and don't share music you don't have the rights to.</p>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/replace-music-streaming/share.jpg" width="1600" height="880" loading="lazy" decoding="async" alt="PeerTunes on a laptop sharing its library as a link, and a phone asking whether to Import the shared playlist or Play Only" /></div>
+                <div class="tip-body">
+                  <h3>Send your music to your phone</h3>
+                  <p>All it takes is a link, no cable.</p>
+                  <ol class="steps">
+                    <li>On the laptop, open <strong>Add Music</strong>, then <strong>Share Library</strong>, and copy the link.</li>
+                    <li>Send yourself the link, by email for example, and paste it into PeerSky's address bar on your phone.</li>
+                    <li>Tap <strong>Import</strong>, and the playlist opens.</li>
+                    <li>Tap <strong>Keep On This Device</strong> to save the songs on your phone.</li>
+                  </ol>
+                  <p>Leave PeerSky open on the laptop until the phone says <strong>All Saved</strong>. If you only want to listen, tap <strong>Play Only</strong> instead of <strong>Import</strong>.</p>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/replace-music-streaming/offline.jpg" width="1200" height="1106" loading="lazy" decoding="async" alt="A playlist on a phone with a blue mark on every saved song, and the All Saved screen" /></div>
+                <div class="tip-body">
+                  <h3>Listen offline</h3>
+                  <p>Good for flights, or that one dead spot on the way home. Songs you added on the phone itself already play offline, so this is for playlists that came from another device.</p>
+                  <ol class="steps">
+                    <li>On your phone, open a playlist.</li>
+                    <li>Tap <strong>Keep On This Device</strong>.</li>
+                    <li>Wait until it says <strong>All Saved</strong>, and you can go.</li>
+                  </ol>
+                </div>
+              </li>
+            </ul>
+            <ul class="tips tips-notes" role="list">
+              <li class="tip tip-note">
+                <h3>How the wheel works</h3>
+                <p>Circle your finger around it to scroll. The middle picks, the top goes back and the bottom plays or pauses. Hold the middle on a song, then pick <strong>Add to Playlist</strong>.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>On your lock screen</h3>
+                <p>Lock your phone and the music keeps playing, with the cover and the controls on the lock screen. iPhones also get home screen widgets.</p>
+              </li>
+            </ul>
+            <a class="collection-more" href="../blog/replace-music-streaming/">Read the post: Replace your music streaming app with songs you own <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+
+        <details class="collection" id="hyperdrive">
+          <summary>
+            <span class="collection-icon is-drive" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10.5a3.5 3.5 0 0 0 .5-6.96 5.5 5.5 0 0 0-10.6-1.44A4.3 4.3 0 0 0 7 18z" /></svg></span>
+            <span class="collection-text">
+              <span class="collection-title">Hyperdrive</span>
+              <span class="collection-sub">Your own cloud, on a spare laptop</span>
+            </span>
+            <svg class="collection-chevron" aria-hidden="true" width="18" height="18" viewBox="0 0 10 10" fill="none"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <div class="collection-body">
+            <p class="collection-intro">An old laptop in a drawer can be your own cloud, once you link it to your phone. Files you save as Private show up on it by themselves. There's no monthly bill, and you get as much space as the laptop has.</p>
+            <ul class="tips" role="list">
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/spare-device-private-cloud/link.jpg" width="1600" height="917" loading="lazy" decoding="async" alt="Link Device on a computer and on a phone, both showing the same code" /></div>
+                <div class="tip-body">
+                  <h3>Link your phone and laptop</h3>
+                  <p>You do this once. After that both can open your private files, and nobody else can, not even us.</p>
+                  <ol class="steps">
+                    <li>On the phone, open <strong>Settings</strong>, <strong>Link Device</strong>, then <strong>Sync with another device</strong>. It shows a code.</li>
+                    <li>On the laptop, go to the same place and press <strong>Send from here</strong>. Press <strong>Scan code</strong> and hold the phone up to the laptop's camera, or use <strong>Paste code</strong> if it has none. Then press <strong>Send</strong>.</li>
+                    <li>The laptop shows a code back. Scan it with the phone.</li>
+                    <li>If both screens show the same six characters, tap <strong>It matches</strong>.</li>
+                    <li>When the phone says <strong>Close PeerSky to finish</strong>, close it from your recent apps and open it again.</li>
+                  </ol>
+                  <p>You'll need to sign in to websites on the phone again.</p>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/spare-device-private-cloud/upload.jpg" width="1200" height="1122" loading="lazy" decoding="async" alt="Hyperdrive on a phone: choosing Private for a file, then the uploaded file with its hyper:// link" /></div>
+                <div class="tip-body">
+                  <h3>Save a file as Private</h3>
+                  <p>Your phone encrypts it before it goes anywhere, so only your linked devices can open it. There's no size limit. You can pick up to 10 files at a time, or a folder of up to 50.</p>
+                  <ol class="steps">
+                    <li>On your phone, open <strong>Hyperdrive</strong> and tap <strong>Choose file</strong>.</li>
+                    <li>Pick <strong>Files</strong> or <strong>Folder</strong>.</li>
+                    <li>Tap <strong>Private</strong>, then choose what you want to save.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/spare-device-private-cloud/devices.jpg" width="1600" height="917" loading="lazy" decoding="async" alt="Hyperdrive on a laptop listing a PDF from the phone, and Hyperdrive on the phone listing a text file from the laptop" /></div>
+                <div class="tip-body">
+                  <h3>Find it on the laptop</h3>
+                  <p>By the time you've walked over, it's usually there.</p>
+                  <ol class="steps">
+                    <li>On the laptop, open <strong>Hyperdrive</strong>.</li>
+                    <li>Look under <strong>From your devices</strong> and press <strong>Open</strong>.</li>
+                  </ol>
+                  <p>The laptop's private files show up on your phone too, under <strong>From your devices</strong>.</p>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/spare-device-private-cloud/views.jpg" width="1600" height="917" loading="lazy" decoding="async" alt="A phone's private photos laid out by day on a laptop, and one of the laptop's private movies open on the phone" /></div>
+                <div class="tip-body">
+                  <h3>Look through your photos</h3>
+                  <p>Your pictures are sorted by the day you took them, like in an album.</p>
+                  <ol class="steps">
+                    <li>In Hyperdrive, open a folder of pictures.</li>
+                    <li>Switch between <strong>Photos</strong>, <strong>Videos</strong> and <strong>Files</strong> at the top.</li>
+                    <li>Open a photo and press the i to see when and where you took it.</li>
+                  </ol>
+                  <p>Your own device works out the place. Nobody else learns where you were.</p>
+                </div>
+              </li>
+            </ul>
+            <ul class="tips tips-notes" role="list">
+              <li class="tip tip-note">
+                <h3>Who can open a file</h3>
+                <p>You choose when you upload it. <strong>Public</strong> is for anyone with the link, and they can see your other public files too. <strong>Private</strong> is for your own devices. On a phone there's also <strong>This device only</strong>, which keeps it on that phone.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Sent the link to the wrong person?</h3>
+                <p>If the file is Private, no harm done. All they get is a line saying the drive is private.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Leave the laptop on</h3>
+                <p>It can only get your files while it's awake with PeerSky open, so set it not to sleep and leave the lid open.</p>
+              </li>
+            </ul>
+            <a class="collection-more" href="../blog/spare-device-private-cloud/">Read the post: Use any spare device as your private cloud with PeerSky <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+
+        <details class="collection" id="p2pmd">
+          <summary>
+            <span class="collection-icon is-notes" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" /><path d="M14 3v5h5M9 13h6M9 17h4" /></svg></span>
+            <span class="collection-text">
+              <span class="collection-title">P2PMD</span>
+              <span class="collection-sub">Write notes together</span>
+            </span>
+            <svg class="collection-chevron" aria-hidden="true" width="18" height="18" viewBox="0 0 10 10" fill="none"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <div class="collection-body">
+            <p class="collection-intro">Two people or a whole class can write in the same note and see each other's words as they come. Each note has a key, a long code you send to the people you want in it. On the same Wi-Fi it works without internet.</p>
+            <ul class="tips" role="list">
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/notes-you-write-together/start.jpg" width="1200" height="1106" loading="lazy" decoding="async" alt="P2PMD on a phone: choosing a name, then a new note with Private picked" /></div>
+                <div class="tip-body">
+                  <h3>Start a note</h3>
+                  <p>The note lives on your device, and only people with its key can open it.</p>
+                  <ol class="steps">
+                    <li>Open <strong>P2PMD</strong> and pick a name. On a phone you can keep the one it suggests, even if it's Sleepy Walrus.</li>
+                    <li>Press <strong>Create Note</strong>.</li>
+                    <li>Leave it on <strong>Private</strong> and press <strong>Create note</strong>.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/notes-you-write-together/invite.jpg" width="1600" height="880" loading="lazy" decoding="async" alt="A laptop with a note's key pasted under Join existing note, and the phone hosting the note sharing its invite" /></div>
+                <div class="tip-body">
+                  <h3>Invite people</h3>
+                  <p>Whoever has the note's key can write in it, so be a bit careful who you send it to.</p>
+                  <ol class="steps">
+                    <li>On a phone, tap the share button, then <strong>Share invite</strong>. On a computer, press the ⊕ next to <strong>Key</strong> to copy it.</li>
+                    <li>Your friend opens P2PMD and pastes the key under <strong>Join existing note</strong>.</li>
+                    <li>They press <strong>Join Note</strong>.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/notes-you-write-together/together.jpg" width="1600" height="880" loading="lazy" decoding="async" alt="A new line typed into a note on a laptop, and the people in the note listed on the phone that hosts it" /></div>
+                <div class="tip-body">
+                  <h3>Write at the same time</h3>
+                  <p>Everyone gets a color, and the names on the cursors show who's typing where.</p>
+                  <ol class="steps">
+                    <li>Start typing. If two of you change the same line, both edits stay.</li>
+                    <li>On a phone, the <strong>Peers</strong> button at the top shows how many are in. Tap it to see who.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/notes-you-write-together/slides.jpg" width="1200" height="1106" loading="lazy" decoding="async" alt="A note shown as the first of three slides, and the Research Paper template laid out in two columns with an equation" /></div>
+                <div class="tip-body">
+                  <h3>Turn a note into slides</h3>
+                  <p>For when your talk is in ten minutes and all you have is notes.</p>
+                  <ol class="steps">
+                    <li>Type --- on a line by itself wherever a new slide should start.</li>
+                    <li>Press <strong>View as Slides</strong> in the toolbar, the button that looks like a screen.</li>
+                  </ol>
+                  <p>The <strong>Research Paper</strong> template sets your text in two columns, equations included.</p>
+                </div>
+              </li>
+            </ul>
+            <ul class="tips tips-notes" role="list">
+              <li class="tip tip-note">
+                <h3>You don't need to know Markdown</h3>
+                <p>It's a few simple marks for headings and lists, and there are buttons that add them for you. <strong>Preview</strong> shows how it will look.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>If you have to leave</h3>
+                <p>You can all write while the person who started the note has it open. If they close it, the others can only read it until it's open again. For a long class, start the note on a computer.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Let the AI write a first draft</h3>
+                <p><strong>Local AI</strong> is below the note on a computer, and the robot in the toolbar on a phone. Say what you want and press <strong>Generate</strong>. If you don't like an edit, press <strong>Undo</strong>.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Send it out</h3>
+                <p>You can export the note as a PDF to send or print. <strong>Publish</strong> turns it into a link instead, and you choose who can open it.</p>
+              </li>
+            </ul>
+            <a class="collection-more" href="../blog/notes-you-write-together/">Read the post: Notes you write together in P2PMD, with no server in between <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+
+        <details class="collection" id="torrents">
+          <summary>
+            <span class="collection-icon is-torrents" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4v7a3 3 0 0 0 6 0V4h4v7a7 7 0 0 1-14 0z" /><path d="M5 8h4M15 8h4" /></svg></span>
+            <span class="collection-text">
+              <span class="collection-title">Torrents</span>
+              <span class="collection-sub">Download torrents in PeerSky</span>
+            </span>
+            <svg class="collection-chevron" aria-hidden="true" width="18" height="18" viewBox="0 0 10 10" fill="none"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <div class="collection-body">
+            <p class="collection-intro">With a torrent, you get a file from many people at once, and each of them sends you a small piece. PeerSky opens torrents in a tab, with nothing else to install. This one only works on a computer.</p>
+            <ul class="tips" role="list">
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/torrents-in-your-browser/start.jpg" width="1600" height="1060" loading="lazy" decoding="async" alt="The torrent page for House on Haunted Hill, started, showing how much has come in, how fast and from how many peers" /></div>
+                <div class="tip-body">
+                  <h3>Open a torrent</h3>
+                  <p>Websites share torrents as something called a magnet link.</p>
+                  <ol class="steps">
+                    <li>Click the magnet link, or paste it into the address bar.</li>
+                    <li>Press <strong>Start Torrent</strong>. Nothing downloads until you do.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/torrents-in-your-browser/watch.jpg" width="1600" height="1060" loading="lazy" decoding="async" alt="House on Haunted Hill playing in a PeerSky tab while its torrent downloads" /></div>
+                <div class="tip-body">
+                  <h3>Watch while it downloads</h3>
+                  <p>Handy for a long film.</p>
+                  <ol class="steps">
+                    <li>Press <strong>Play</strong> next to a video or a song.</li>
+                    <li>It opens in a new tab and plays while the rest comes in.</li>
+                  </ol>
+                  <p>MP4 and WebM videos play right there.</p>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/torrents-in-your-browser/done.jpg" width="1600" height="1060" loading="lazy" decoding="async" alt="The Skeleton Dance torrent at 100 percent, saved to Downloads and stopped on its own, with no seeding" /></div>
+                <div class="tip-body">
+                  <h3>Find your files</h3>
+                  <p>When a download is done, PeerSky stops the torrent for you.</p>
+                  <ol class="steps">
+                    <li>Open your Downloads folder, then the one called <strong>PeerskyTorrents</strong>.</li>
+                    <li>If you'd like to help others get the file too, press <strong>Start Seeding</strong>.</li>
+                  </ol>
+                </div>
+              </li>
+              <li class="tip">
+                <div class="tip-pic"><img src="../blog/torrents-in-your-browser/vpn.jpg" width="1600" height="1060" loading="lazy" decoding="async" alt="The Skeleton Dance torrent page with a green Through your VPN badge next to its title" /></div>
+                <div class="tip-body">
+                  <h3>Use a VPN</h3>
+                  <p>In any torrent app, people downloading the same file can see your IP address, the number the internet finds your device by. A VPN hides it.</p>
+                  <ol class="steps">
+                    <li>Open <strong>Settings</strong>, then <strong>Extensions</strong>.</li>
+                    <li>The note about VPNs on that page links to one. Open it and copy its address.</li>
+                    <li>Go back to the Extensions tab, paste it in the box and press <strong>Install</strong>. Then open it from the puzzle button at the top and turn it on.</li>
+                    <li>Open your torrent again and look for <strong>Through your VPN</strong> at the top.</li>
+                  </ol>
+                  <p>A VPN app for your whole computer works as well, as long as it allows torrents.</p>
+                </div>
+              </li>
+            </ul>
+            <ul class="tips tips-notes" role="list">
+              <li class="tip tip-note">
+                <h3>All of them in one list</h3>
+                <p>Go to <strong>Settings</strong>, then <strong>BitTorrent</strong>. You can pause a torrent there, or copy its magnet link for a friend.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>What to download</h3>
+                <p>The Internet Archive has old films anyone is free to download. Start with one of those. Whatever you pick, make sure you're allowed to have it.</p>
+              </li>
+            </ul>
+            <a class="collection-more" href="../blog/torrents-in-your-browser/">Read the post: Torrents, right in your browser <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+
+        <details class="collection" id="your-devices">
+          <summary>
+            <span class="collection-icon is-devices" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="12" height="9" rx="1.5" /><path d="M1 17.5h14" /><rect x="16" y="8" width="6.5" height="11" rx="1.5" /><path d="M18.5 16h1.5" /></svg></span>
+            <span class="collection-text">
+              <span class="collection-title">Your devices, together</span>
+              <span class="collection-sub">Link your phone and computer, keep a backup</span>
+            </span>
+            <svg class="collection-chevron" aria-hidden="true" width="18" height="18" viewBox="0 0 10 10" fill="none"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <div class="collection-body">
+            <p class="collection-intro">There are no PeerSky accounts, so you link your devices to each other. Put PeerSky on both, then open <strong>Link Device</strong> in <strong>Settings</strong>.</p>
+            <ul class="tips tips-notes" role="list">
+              <li class="tip tip-note">
+                <h3>Link your phone and computer</h3>
+                <p>Your chats, tabs, bookmarks and private files come over from the computer, and so do your five newest notes.</p>
+                <ol class="steps">
+                  <li>On the phone, open <strong>Settings</strong>, <strong>Link Device</strong>, then <strong>Sync with another device</strong>. It shows a code.</li>
+                  <li>On the computer, go to the same place and press <strong>Send from here</strong>. Press <strong>Scan code</strong> and hold the phone up to the computer's camera, or use <strong>Paste code</strong> if it has none. Then press <strong>Send</strong>.</li>
+                  <li>The computer shows a code back. Scan it with the phone.</li>
+                  <li>If both screens show the same six characters, tap <strong>It matches</strong>.</li>
+                  <li>When the phone says <strong>Close PeerSky to finish</strong>, close it from your recent apps and open it again.</li>
+                </ol>
+                <p>You'll need to sign in to websites on the phone again.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Move to a new phone</h3>
+                <p>Your tabs, bookmarks, history, settings, PeerChat chats, notes and files move to the new phone. Downloads, AI models and what's in AI Chat stay behind. If you've used PeerSky on the new one already, this replaces what you had there.</p>
+                <ol class="steps">
+                  <li>On the new phone, open <strong>Settings</strong>, <strong>Link Device</strong>, then <strong>Sync with another device</strong>. It shows a code.</li>
+                  <li>On the old phone, go to the same place, tap <strong>Send from here</strong>, scan that code, then tap <strong>Send</strong>.</li>
+                  <li>The old phone shows a code back. Scan it with the new one.</li>
+                  <li>If both screens show the same six characters, tap <strong>It matches</strong>.</li>
+                  <li>When the new phone says <strong>Close PeerSky to finish</strong>, close it from your recent apps and open it again.</li>
+                </ol>
+                <p>You'll need to sign in to websites again on the new phone. If you're giving the old phone away, wait until the new one has everything, then tap <strong>Remove my data from this phone</strong> on the old one.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Make a backup</h3>
+                <p>We don't have a copy of your things. If you lose your only device, they're gone, unless you made a backup.</p>
+                <ol class="steps">
+                  <li>Open <strong>Settings</strong>, <strong>Link Device</strong>, then <strong>Save a backup file</strong>.</li>
+                  <li>Make up a passphrase of at least 12 characters. On a computer, tick <strong>Include private files</strong> if you have any.</li>
+                  <li>Press <strong>Create backup</strong>.</li>
+                  <li>Keep the file somewhere other than this device, like a USB stick.</li>
+                </ol>
+                <p>Write the passphrase down. We can't get it back for you.</p>
+              </li>
+              <li class="tip tip-note">
+                <h3>Send a page to your computer</h3>
+                <p>That long article you found on your phone is easier to read on a bigger screen.</p>
+                <ol class="steps">
+                  <li>On your phone, tap the three dots, then <strong>Send to Your Devices</strong>.</li>
+                  <li>On your computer, open <strong>PeerChat</strong>. The page is in the chat called <strong>You</strong>.</li>
+                </ol>
+              </li>
+            </ul>
+            <a class="collection-more" href="../support/">More on moving and backups in Support <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+
+        <details class="collection" id="browsing">
+          <summary>
+            <span class="collection-icon is-browsing" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18" /><path d="M12 3c2.6 2.4 3.9 5.4 3.9 9s-1.3 6.6-3.9 9c-2.6-2.4-3.9-5.4-3.9-9S9.4 5.4 12 3z" /></svg></span>
+            <span class="collection-text">
+              <span class="collection-title">Everyday browsing</span>
+              <span class="collection-sub">Regular websites, minus the ads</span>
+            </span>
+            <svg class="collection-chevron" aria-hidden="true" width="18" height="18" viewBox="0 0 10 10" fill="none"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <div class="collection-body">
+            <p class="collection-intro">You can use PeerSky as your normal browser. Websites open and you sign in as usual.</p>
+            <ul class="tips tips-notes" role="list">
+              <li class="tip tip-note">
+                <h3>Ads are already blocked</h3>
+                <p>You don't have to set anything up. If you ever want to change it, it's here:</p>
+                <ul class="steps">
+                  <li>On a computer, press the puzzle button at the top, then <strong>uBlock Origin</strong>.</li>
+                  <li>On a phone, open <strong>Settings</strong>, then <strong>Privacy</strong>, and find <strong>Block ads and trackers</strong>.</li>
+                </ul>
+              </li>
+              <li class="tip tip-note">
+                <h3>Go incognito</h3>
+                <p>Incognito keeps no history, and its cookies are gone once you close the last incognito tab or window.</p>
+                <ul class="steps">
+                  <li>On a computer, open the <strong>File</strong> menu and pick <strong>New Incognito Window</strong>. On Windows and Linux, press the PeerSky bird at the top left to get to it.</li>
+                  <li>On a phone, tap the three dots, then <strong>New Incognito Tab</strong>.</li>
+                </ul>
+              </li>
+              <li class="tip tip-note">
+                <h3>Clear everything at once</h3>
+                <p>On your phone, Burn closes every tab and clears your history. Your bookmarks, chats and notes stay.</p>
+                <ol class="steps">
+                  <li>Tap the fire button in the middle of the bottom bar.</li>
+                  <li>Tap <strong>Burn</strong>.</li>
+                </ol>
+              </li>
+              <li class="tip tip-note">
+                <h3>Read only the article</h3>
+                <p>On your phone, Reader View shows only the article, in the text size you like.</p>
+                <ol class="steps">
+                  <li>Open an article and tap the three dots.</li>
+                  <li>Tap <strong>Reader View</strong>.</li>
+                </ol>
+              </li>
+              <li class="tip tip-note">
+                <h3>Who can see your IP address</h3>
+                <p>Your IP address is the number the internet uses to reach your device. Every website you visit can see it, and so can the people you connect to directly, as in any peer-to-peer app. If you'd rather they didn't, use a VPN that allows peer-to-peer connections, and they'll see its address instead.</p>
+              </li>
+            </ul>
+            <a class="collection-more" href="../#faq">More answers in the FAQ <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+      </div>
+
+      <p class="tips-end">Still stuck? <a href="../support/">Support</a> has more answers, and a way to reach us.</p>
+
+      <peersky-footer></peersky-footer>
+    </div>
+  </main>
+
+  <script>
+    // A link to one part of this page, like /tutorials/#peerchat, opens it.
+    (function () {
+      function openTarget () {
+        var id = location.hash.slice(1)
+        try { id = decodeURIComponent(id) } catch (e) {}
+        var target = id && document.getElementById(id)
+        if (target && target.tagName === 'DETAILS') target.open = true
+      }
+      addEventListener('hashchange', openTarget)
+      openTarget()
+    })()
+  </script>
+  <script src="../components/footer.js"></script>
+  <script src="../components/theme-toggle.js"></script>
+</body>
+
+</html>

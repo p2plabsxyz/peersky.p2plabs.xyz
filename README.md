@@ -22,7 +22,8 @@ Every push to `main` goes live (see `.github/workflows/deploy-distributed-press.
 
 ## What's where
 
-- `index.html` is the home page. `install/`, `mobile/`, `news/`, `press/`, `support/` and `peerchat/` are the other pages.
+- `index.html` is the home page. `install/`, `mobile/`, `news/`, `press/`, `support/`, `peerchat/` and `tutorials/` are the other pages.
+- `tutorials/` says what PeerSky is and gives short steps for each app, taken from the blog posts and the apps' own help. It's the third item in the home page's Docs menu. The words in bold are the buttons as they are on screen, so change them there when an app changes them.
 - `blog/` has the blog page (`blog/index.html`), the RSS feed (`blog/feed.xml`) and one folder per post.
 - `components/` has the parts pages share: the footer, the theme toggle and the post author line.
 - `site.css` has the site's own styles. `lib/tailwind.min.css` is Tailwind 2, so its classes work too.
