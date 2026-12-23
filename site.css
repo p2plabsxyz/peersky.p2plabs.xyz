@@ -2138,7 +2138,8 @@ ul.steps {
   margin-top: 4px;
 }
 
-.tip .steps + p {
+.tip .steps + p,
+.tip p + p {
   margin-top: 10px;
 }
 
