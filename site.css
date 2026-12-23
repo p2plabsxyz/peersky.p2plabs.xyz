@@ -2245,13 +2245,21 @@ html[data-theme="dark"] body {
   color: var(--body);
 }
 
-/* The home page banner: one picture per theme, each drawn on that theme's
-   page colour, so neither shows a box. Only the one in use is fetched. */
-.hero-banner {
-  aspect-ratio: 2000 / 833;
-  background: url("images/banner.jpg") center / contain no-repeat;
+/* The cartoon on the home page, as wide as the row of download buttons under
+   it: three of 544 by 182 at 46px tall, and two gaps of 14px. The box cuts the
+   corners, so Safari's controls are cut too and full screen is not. */
+.hero-video {
+  max-width: calc(3 * 46px * 544 / 182 + 2 * 14px);
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  overflow: hidden;
 }
-html[data-theme="dark"] .hero-banner { background-image: url("images/banner-dark.jpg"); }
+.hero-video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.hero-video video:focus-visible { outline-offset: -3px; }
 
 html[data-theme="dark"] h1,
 html[data-theme="dark"] h2,

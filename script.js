@@ -290,6 +290,18 @@ if (docsMenu) {
   });
 }
 
+// The cartoon has a poster for each theme.
+const heroVideo = document.querySelector(".hero-video video");
+if (heroVideo) {
+  const root = document.documentElement;
+  const setPoster = () => {
+    const theme = root.dataset.theme === "dark" ? "dark" : "light";
+    heroVideo.poster = `./video/poster-${theme}.jpg`;
+  };
+  setPoster();
+  new MutationObserver(setPoster).observe(root, { attributeFilter: ["data-theme"] });
+}
+
 // PeerChat in the community line opens the two steps for P2P Republic. The
 // dialog closes on its button, on Escape, or on a click outside it.
 const peerchatDialog = document.getElementById("peerchat-dialog");

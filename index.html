@@ -111,10 +111,16 @@
         </a>
         <span>- bridged)</span>
       </div>
-      <!-- One picture per theme, each on its page's own colour. As a CSS
-           background, only the one shown is fetched (site.css). -->
-      <div class="hero-banner mx-auto my-4 w-full" role="img"
-        aria-label="PeerSky on a laptop and two phones: a P2PMD note on an iPhone, a P2PMD note two people are writing together beside a Wikipedia article in split view on the desktop, and PeerTunes on an Android phone"></div>
+      <!-- The cartoon. Only its poster is fetched until someone presses play;
+           script.js picks the poster that goes with the theme. -->
+      <div class="hero-video mx-auto my-4 w-full">
+        <video width="1920" height="1080" controls playsinline preload="none" poster="./video/poster-light.jpg"
+          aria-label="What is PeerSky? A three minute cartoon">
+          <source src="./video/what-is-peersky.mp4" type="video/mp4" />
+          <track kind="captions" src="./video/what-is-peersky.vtt" srclang="en" label="English" />
+          <a class="text-blue-600 hover:text-blue-500 underline" href="./video/what-is-peersky.mp4">Watch What is PeerSky?</a>
+        </video>
+      </div>
 
       <!-- Download Releases Section -->
       <section id="downloads" class="mt-6 mb-6" aria-label="Downloads">
